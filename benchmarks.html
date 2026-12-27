@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Benchmarks | BioRead</title>
+<meta name="description" content="Free benchmarks: Lab Monkey Price Index, AI Revenue Index, Startup Scorecard, Scaling Table.">
+<meta name="claude:search" content="Free benchmarks: Lab Monkey Price Index, AI Revenue Index, Startup Scorecard, Scaling Table.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.0.17/300.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5.0.17/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5.0.20/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5.0.20/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/manrope@5.0.20/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.0.20/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.0.20/500.css">
+<style>
+:root{--bg:#17120F;--dk:#0F0B09;--card:#211915;--ink:#EFE7DB;--ink2:#CFC4B5;
+ --mu:#8E8377;--hair:rgba(239,231,219,.11);--hair2:rgba(239,231,219,.2);
+ --gold:#B99A6B;--gold2:#D9C19A;--cu:#D1784E}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);
+ font:400 17px/1.65 Manrope,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.m,.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+a{color:inherit}
+::selection{background:rgba(185,154,107,.3)}
+.w{max-width:1240px;margin:0 auto;padding:0 32px}
+h1,h2,.dsp{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;letter-spacing:-.015em}
+nav{position:sticky;top:0;z-index:30;background:rgba(23,18,15,.86);
+ backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
+nav .w{display:flex;align-items:baseline;gap:30px;height:62px}
+nav .lg{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:25px;
+ letter-spacing:-.01em;margin-right:auto}
+nav .lg span{color:var(--gold)}
+nav a.nv{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mu);
+ text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px}
+nav a.nv:hover{color:var(--ink);border-color:var(--gold)}
+@media(max-width:880px){nav a.nv{display:none}}
+header{background:var(--dk);position:relative;overflow:hidden;border-bottom:1px solid var(--hair)}
+header svg{position:absolute;right:-70px;top:-60px;height:135%;width:auto;pointer-events:none}
+@media(max-width:900px){header svg{right:-150px;top:-30px;height:auto;width:122%;opacity:.3}}
+header .w{position:relative;padding:102px 32px 0}
+h1{font-size:clamp(42px,6.4vw,82px);line-height:1.02;max-width:15ch}
+header p.sub{margin-top:28px;max-width:52ch;font-size:18px;line-height:1.7;color:var(--ink2);opacity:.88}
+.strip{position:relative;display:grid;grid-template-columns:repeat(3,1fr);
+ margin-top:76px;border-top:1px solid var(--hair)}
+.strip div{padding:22px 28px 26px;border-right:1px solid var(--hair)}
+.strip div:first-child{padding-left:0}
+.strip div:last-child{border-right:0}
+.strip b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;
+ font-size:clamp(30px,3.6vw,44px);letter-spacing:-.02em;line-height:1.1}
+.strip i{display:block;font-style:normal;font-size:13.5px;color:var(--mu);margin-top:9px;line-height:1.5}
+@media(max-width:760px){.strip{grid-template-columns:1fr}
+ .strip div{border-right:0;border-bottom:1px solid var(--hair);padding-left:0}}
+section{padding:82px 0 10px}
+.hd{border-top:1px solid var(--hair2);padding-top:18px;margin-bottom:30px;
+ display:flex;gap:30px;align-items:flex-start;flex-wrap:wrap}
+.hd h2{font-size:clamp(32px,4vw,46px);line-height:1.1;flex:0 0 auto;max-width:16ch}
+.hd p{color:var(--mu);max-width:50ch;font-size:16.5px;flex:1 1 320px;line-height:1.7}
+.hd .tag{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--gold);
+ width:100%;margin-bottom:11px;letter-spacing:.05em}
+.tw{overflow-x:auto;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:780px}
+th{font-family:"JetBrains Mono",monospace;font-weight:500;font-size:11.5px;
+ color:var(--mu);text-align:left;padding:14px 16px;border-bottom:1px solid var(--hair2);
+ white-space:nowrap;letter-spacing:.04em}
+td{padding:15px 16px;border-bottom:1px solid var(--hair);vertical-align:top;font-size:15px}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:rgba(239,231,219,.035)}
+td.co b{display:block;font-weight:600}
+td.co i,td.pg i,td.pt i{display:block;font-style:normal;font-family:"JetBrains Mono",monospace;
+ font-size:11.5px;color:var(--mu);margin-top:4px}
+td.ph,td.rv,td.num,td.dt{font-family:"JetBrains Mono",monospace;font-size:13.5px;white-space:nowrap}
+td.num{text-align:right}
+td.got{color:var(--gold);font-weight:500}
+td.got i.w{display:block;font-style:normal;font-family:"JetBrains Mono",monospace;font-size:10.5px;
+ color:var(--mu);font-weight:400;margin-top:5px;max-width:196px;white-space:normal;line-height:1.5;text-align:right}
+td.ch{font-family:"JetBrains Mono",monospace;font-size:13px;white-space:nowrap}
+.was{color:var(--mu);text-decoration:line-through;text-decoration-thickness:1px;opacity:.75}
+.now{display:inline-block;margin-left:10px}
+.mk{display:block;font-style:normal;color:var(--cu);font-size:11.5px;margin-top:4px}
+td.src a{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);
+ text-decoration:none;border-bottom:1px solid var(--hair2);display:inline-block;margin-right:10px}
+td.src a:hover{color:var(--gold);border-color:var(--gold)}
+td.bar{min-width:172px}
+td.bar span{display:block;height:6px;background:var(--gold);max-width:100%;border-radius:3px}
+td.bar b{font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:500;
+ color:var(--mu);display:block;margin-top:7px}
+.fl{display:flex;gap:9px;margin-bottom:16px;flex-wrap:wrap}
+.fl button{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mu);
+ background:transparent;border:1px solid var(--hair2);border-radius:999px;padding:8px 17px;cursor:pointer}
+.fl button[aria-pressed=true]{background:var(--gold);color:#17120F;border-color:var(--gold)}
+.fl button:hover:not([aria-pressed=true]){color:var(--ink);border-color:var(--gold)}
+.sgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(214px,1fr));gap:14px}
+.sg{padding:22px 22px 26px;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
+.sg h3{font-size:19px;font-weight:600;line-height:1.35;letter-spacing:-.005em}
+.sg .met{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);margin-top:9px;line-height:1.55}
+.sg .st{font-family:"JetBrains Mono",monospace;font-size:12.5px;margin:17px 0 11px;
+ display:inline-block;padding:4px 12px;border:1px solid var(--hair2);border-radius:999px;color:var(--mu)}
+.sg.yes .st{background:var(--gold);color:#17120F;border-color:var(--gold)}
+.sg.mix .st{color:var(--cu);border-color:var(--cu)}
+.sg .note{font-size:14.5px;color:var(--ink2);opacity:.8;line-height:1.6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.two>div{padding:26px 28px;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+.two h3{font-size:21px;font-weight:600;margin-bottom:12px}
+.two p{color:var(--mu);font-size:15.5px;margin-bottom:12px;line-height:1.65}
+.two ol{margin-left:19px;font-size:15.5px;color:var(--mu);line-height:1.65}
+.two li{margin-bottom:8px}
+.empty{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--mu);
+ border:1px dashed var(--hair2);border-radius:10px;padding:18px;margin-top:16px;line-height:1.7}
+.jd{background:var(--card);border:1px solid var(--hair);border-left:2px solid var(--gold);
+ border-radius:14px;padding:28px 30px;max-width:740px}
+.jd .q{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:28px;line-height:1.28}
+.jd dl{display:grid;grid-template-columns:134px 1fr;gap:11px 20px;margin-top:22px;font-size:14.5px}
+.jd dt{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);padding-top:3px}
+.jd dd{color:var(--ink2)}
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(222px,1fr));gap:14px;margin-top:8px}
+.pr>div{padding:26px 24px 30px;border:1px solid var(--hair);border-radius:14px;background:var(--card)}
+.pr .amt{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:40px;
+ letter-spacing:-.02em;line-height:1.1}
+.pr h3{font-family:"JetBrains Mono",monospace;font-size:11.5px;font-weight:500;color:var(--gold);
+ margin-bottom:15px;letter-spacing:.05em}
+.pr p{color:var(--mu);font-size:14.5px;margin-top:13px;line-height:1.6}
+footer{background:var(--dk);border-top:1px solid var(--hair);margin-top:92px;
+ padding:60px 0 50px;font-size:15px;color:var(--ink2)}
+footer .w{display:grid;grid-template-columns:1.7fr 1fr;gap:44px}
+@media(max-width:760px){footer .w{grid-template-columns:1fr}}
+footer b{font-family:"Cormorant Garamond",Georgia,serif;color:var(--ink);display:block;
+ font-size:24px;font-weight:300;margin-bottom:13px}
+footer p{max-width:48ch;line-height:1.7;opacity:.85}
+footer .fine{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);
+ margin-top:32px;line-height:1.8;opacity:1}
+.asof{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);
+ margin-top:15px;padding-bottom:4px}
+
+.qs{display:flex;gap:44px;padding:15px 0;overflow-x:auto;border-bottom:1px solid var(--hair);scrollbar-width:none}
+.qs div{min-width:300px;flex:1;font-size:13px;color:var(--mu);line-height:1.55}
+.qs b{display:block;color:var(--ink2);font-weight:500;margin-top:6px;font-size:11px;font-family:"JetBrains Mono",monospace}
+.hero{position:relative;text-align:center;padding:58px 0 50px}
+.hero .eb{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--gold);letter-spacing:.16em;text-transform:uppercase}
+.hero .wm{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(52px,8.2vw,108px);
+ line-height:1;letter-spacing:-.025em;margin:16px 0 10px}
+.hero .wm span{color:var(--gold)}
+.hero .tl{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(20px,2.3vw,28px);
+ color:var(--ink2);max-width:30ch;margin:0 auto;line-height:1.35}
+.cta{display:flex;gap:12px;justify-content:center;margin-top:32px;flex-wrap:wrap}
+.cta a{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.04em;padding:13px 26px;border-radius:999px;
+ border:1px solid var(--hair2);color:var(--ink);text-decoration:none}
+.cta a.g{background:var(--gold);color:#17120F;border-color:var(--gold);font-weight:500}
+.cta a:hover{border-color:var(--gold)}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--hair2);overflow-x:auto;scrollbar-width:none;margin-top:8px}
+.tabs button{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--mu);background:none;border:0;
+ border-bottom:2px solid transparent;padding:15px 20px 13px;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--gold)}
+.tabs button:hover{color:var(--ink)}
+.pn{display:none;grid-template-columns:1.25fr 1fr;gap:44px;padding:34px 0 10px;align-items:start}
+.pn.on{display:grid}
+.pn.wide{grid-template-columns:1fr}
+@media(max-width:860px){.pn{grid-template-columns:1fr;gap:24px}}
+.pn .k{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--gold);letter-spacing:.06em}
+.pn h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:clamp(30px,3.4vw,42px);line-height:1.12;margin:10px 0 14px}
+.pn p{color:var(--mu);font-size:15.5px;line-height:1.7;max-width:62ch}
+.pn.wide .pl{max-width:900px}
+.pb{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.pb a{font-family:"JetBrains Mono",monospace;font-size:12px;padding:11px 20px;border-radius:999px;border:1px solid var(--hair2);
+ color:var(--ink);text-decoration:none}
+.pb a.g{background:var(--gold);color:#17120F;border-color:var(--gold);font-weight:500}
+.pr2{display:grid;grid-template-columns:1fr auto;border:1px solid var(--hair);border-radius:14px;background:var(--card);overflow:hidden}
+.pr2 dt,.pr2 dd{padding:14px 20px;border-bottom:1px solid var(--hair);font-size:14px}
+.pr2 dt{color:var(--mu)}
+.pr2 dd{font-family:"JetBrains Mono",monospace;text-align:right;color:var(--ink)}
+.pr2 dt:nth-last-child(2),.pr2 dd:last-child{border-bottom:0}
+.sc{margin-top:6px}
+.sc table{min-width:860px}
+.sc td{font-size:14px;line-height:1.55}
+.sc td.stg{font-weight:600;white-space:nowrap}
+.vd{font-family:"JetBrains Mono",monospace;font-size:11.5px;padding:3px 11px;border-radius:999px;border:1px solid var(--hair2);
+ color:var(--mu);white-space:nowrap}
+.vd.yes{background:var(--gold);color:#17120F;border-color:var(--gold)}
+.vd.mix{color:var(--cu);border-color:var(--cu)}
+a.sr{font-family:"JetBrains Mono",monospace;font-size:10px;color:var(--gold);text-decoration:none;vertical-align:super;
+ margin-left:3px;border-bottom:1px solid var(--hair2)}
+.sub{display:flex;gap:30px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--hair);padding:34px 0 0;margin-top:50px}
+.sub h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:30px;line-height:1.2;flex:1 1 280px}
+.sub form{display:flex;gap:10px;flex:1 1 380px;flex-wrap:wrap}
+.sub input{flex:1 1 200px;background:var(--bg);border:1px solid var(--hair2);border-radius:999px;padding:13px 20px;color:var(--ink);font:inherit;font-size:15px}
+.sub input:focus{outline:1px solid var(--gold)}
+.sub button{font-family:"JetBrains Mono",monospace;font-size:12px;padding:13px 24px;border-radius:999px;border:0;background:var(--gold);color:#17120F;font-weight:500;cursor:pointer}
+.said{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--gold);width:100%;min-height:1em}
+footer.f2{margin-top:56px;padding:40px 0 36px}
+.fc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px}
+.fc h4{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--gold);letter-spacing:.06em;margin-bottom:12px;font-weight:500}
+.fc a{display:block;color:var(--ink2);text-decoration:none;font-size:13.5px;margin-bottom:7px;opacity:.8}
+.fc a:hover{color:var(--gold);opacity:1}
+dialog{border:1px solid var(--hair2);border-radius:16px;background:var(--card);color:var(--ink);padding:0;max-width:440px;width:92vw}
+dialog::backdrop{background:rgba(15,11,9,.82)}
+dialog .in{padding:30px 32px 28px}
+dialog h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:30px;margin-bottom:8px}
+dialog p{color:var(--mu);font-size:14px;line-height:1.6}
+dialog input{width:100%;margin:18px 0 12px;background:var(--bg);border:1px solid var(--hair2);border-radius:999px;padding:13px 20px;color:var(--ink);font:inherit;font-size:15px}
+dialog .row{display:flex;gap:10px;margin-top:18px}
+dialog button{font-family:"JetBrains Mono",monospace;font-size:12px;padding:12px 22px;border-radius:999px;cursor:pointer;border:1px solid var(--hair2);background:transparent;color:var(--ink)}
+dialog button.g{background:var(--gold);color:#17120F;border-color:var(--gold);font-weight:500}
+#dest{margin-top:6px;font-family:"JetBrains Mono",monospace;font-size:12px;line-height:1.7;border-top:1px solid var(--hair);padding-top:14px;color:var(--ink2)}
+#dest b{color:var(--gold)}
+header.hh svg{opacity:.55}
+.hh .w{padding:0 32px}
+.hh .w.hero{padding:52px 32px 54px}
+.rule{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;color:var(--gold2);margin:10px 0 -2px;line-height:1.4;max-width:60ch}
+.pn p.rule{color:var(--gold2);font-size:19px;line-height:1.4}
+.tl2{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mu);margin-top:16px;letter-spacing:.02em}
+.sc tr.grp td{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--gold);letter-spacing:.05em;padding:16px 16px 8px;background:rgba(239,231,219,.025);border-bottom:1px solid var(--hair)}
+.sc tr.grp:hover{background:none}
+.pn p.asof{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);max-width:none;margin-top:14px;line-height:1.6}
+
+nav .w{align-items:center}
+nav .nb{font-family:"JetBrains Mono",monospace;font-size:11.5px;padding:8px 15px;border-radius:999px;border:1px solid var(--hair2);text-decoration:none;color:var(--ink);white-space:nowrap;cursor:pointer;background:none}
+nav .nb.g{background:var(--gold);color:#17120F;border-color:var(--gold);font-weight:500}
+nav a.nv.on{color:var(--ink);border-color:var(--gold)}
+.tk{background:var(--dk);border-bottom:1px solid var(--hair);overflow:hidden;white-space:nowrap}
+.tk .in{display:inline-flex;gap:56px;padding:12px 0 12px 32px;animation:mq 110s linear infinite}
+.tk:hover .in{animation-play-state:paused}
+.tk a{text-decoration:none;font-size:13.5px;color:var(--ink2)}
+.tk a b{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--gold);font-weight:500;margin-right:10px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tk .in{animation:none}}
+.st4{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--hair);border-radius:14px;background:var(--card);margin-top:26px}
+.st4 div{padding:16px 20px;border-right:1px solid var(--hair)}
+.st4 div:last-child{border-right:0}
+.st4 b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:32px;line-height:1.1;letter-spacing:-.01em}
+.st4 i{font-style:normal;font-size:12.5px;color:var(--mu);display:block;margin-top:6px;line-height:1.45}
+@media(max-width:760px){.st4{grid-template-columns:1fr 1fr}.st4 div:nth-child(2){border-right:0}.st4 div:nth-child(-n+2){border-bottom:1px solid var(--hair)}}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.who div{border:1px solid var(--hair);border-radius:14px;background:var(--card);padding:22px 24px}
+.who h4{font-size:15.5px;font-weight:600;margin-bottom:8px;line-height:1.4}
+.who p{color:var(--mu);font-size:14.5px;line-height:1.6}
+@media(max-width:860px){.who{grid-template-columns:1fr}}
+.wl{list-style:none;margin-top:4px}
+.wl li{padding:11px 0;border-bottom:1px solid var(--hair);font-size:14.5px;color:var(--mu);line-height:1.55}
+.wl li b{display:block;color:var(--ink);font-weight:600;font-size:14px;margin-bottom:2px}
+.wl li:last-child{border-bottom:0}
+.ins{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 34px}
+.ins li{padding:14px 0;border-bottom:1px solid var(--hair);font-size:15px;color:var(--mu);line-height:1.6}
+.ins li b{display:block;color:var(--ink);font-weight:600;margin-bottom:3px}
+@media(max-width:760px){.ins{grid-template-columns:1fr}}
+.mh{padding:70px 0 44px;background:var(--dk);border-bottom:1px solid var(--hair);position:relative;overflow:hidden}
+.mh svg{position:absolute;right:-90px;top:-80px;height:150%;width:auto;opacity:.28;pointer-events:none}
+.mh .w{position:relative;padding:0 32px}
+dialog{margin:auto}
+@media(max-width:640px){nav a.nb[href]{display:none}nav .w{gap:12px}nav .nb{font-size:11px;padding:7px 12px}.mh .w{padding:0 20px}.w{padding:0 20px}}
+header.hh{overflow:hidden}
+.eb{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase}
+.mh h1{margin-top:14px;max-width:19ch;font-size:clamp(40px,5.4vw,70px)}
+.mh p.sub{margin-top:20px;max-width:60ch;font-size:18px;line-height:1.7;color:var(--ink2)}
+.sn{position:sticky;top:62px;z-index:20;background:rgba(23,18,15,.94);border-bottom:1px solid var(--hair)}
+.sn .w{display:flex;gap:28px;height:48px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.sn a{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);text-decoration:none;white-space:nowrap}
+.sn a:hover{color:var(--ink)}
+section.s{padding:64px 0 6px;scroll-margin-top:110px}
+.lab{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+h2.h{font-size:clamp(30px,3.6vw,42px);line-height:1.12;margin-bottom:22px;max-width:24ch}
+p.lead{color:var(--ink2);font-size:17px;line-height:1.7;max-width:64ch;margin-bottom:24px}
+.why{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;line-height:1.35;color:var(--gold2);max-width:40ch;border-left:2px solid var(--gold);padding:4px 0 4px 24px}
+.why small{display:block;font-family:Manrope,sans-serif;font-size:14px;color:var(--mu);margin-top:12px;line-height:1.6}
+.fcb{background:var(--card);border:1px solid var(--hair);border-radius:14px;padding:26px 30px;max-width:820px}
+.fcb p{color:var(--ink2);font-size:16px;line-height:1.7}
+.fcb p+p{margin-top:10px}
+.faq{max-width:820px}
+.faq dt{font-weight:600;font-size:16px;margin-top:22px}
+.faq dd{color:var(--mu);font-size:15.5px;line-height:1.65;margin-top:6px}
+.acc{display:grid;grid-template-columns:1.2fr 1fr;gap:14px}
+.acc>div{border:1px solid var(--hair);border-radius:14px;background:var(--card);padding:26px 28px}
+.acc h3{font-size:19px;font-weight:600;margin-bottom:10px}
+.acc p{color:var(--mu);font-size:15px;line-height:1.65}
+@media(max-width:800px){.acc{grid-template-columns:1fr}}
+.pb a,.pb button{font-family:"JetBrains Mono",monospace;font-size:12px;padding:11px 20px;border-radius:999px;border:1px solid var(--hair2);color:var(--ink);text-decoration:none;background:none;cursor:pointer}
+.pb .g{background:var(--gold);color:#17120F;border-color:var(--gold);font-weight:500}
+.c4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:900px){.c4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.c4{grid-template-columns:1fr}}
+.c4 a{display:block;border:1px solid var(--hair);border-radius:14px;background:var(--card);padding:22px 22px 24px;text-decoration:none}
+.c4 a:hover{border-color:var(--gold)}
+.c4 .k{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.c4 b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:40px;line-height:1.05;margin:12px 0 8px;letter-spacing:-.02em}
+.c4 h4{font-size:15px;font-weight:600;margin-bottom:6px}
+.c4 p{font-size:13.5px;color:var(--mu);line-height:1.55}
+.c3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:860px){.c3{grid-template-columns:1fr}}
+.c3 a{display:block;border-top:1px solid var(--hair2);padding:18px 0 8px;text-decoration:none}
+.c3 .k{font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--mu)}
+.c3 h4{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;font-size:25px;line-height:1.22;margin:8px 0}
+.c3 p{font-size:14.5px;color:var(--mu);line-height:1.6}
+.c3 a:hover h4{color:var(--gold2)}
+.pill{font-family:"JetBrains Mono",monospace;font-size:10.5px;padding:3px 10px;border-radius:999px;border:1px solid var(--hair2);color:var(--mu);white-space:nowrap;display:inline-block}
+.pill.f{color:#17120F;background:var(--gold);border-color:var(--gold)}
+.pill.p{color:var(--cu);border-color:var(--cu)}
+td .pill{margin-top:2px}
+.tbl table{min-width:820px}
+.tbl td{font-size:14.5px;line-height:1.55}
+.tbl td.m{font-family:"JetBrains Mono",monospace;font-size:13px;white-space:nowrap}
+.tbl td.r{text-align:right}
+.tbl td.dim{color:var(--mu)}
+.lockrow td{color:var(--mu);font-family:"JetBrains Mono",monospace;font-size:12px;text-align:center;background:rgba(239,231,219,.02)}
+.note{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);margin-top:14px;line-height:1.7;max-width:900px}
+.chart{border:1px solid var(--hair);border-radius:14px;background:var(--card);padding:24px 24px 14px}
+.chart svg{width:100%;height:auto;display:block}
+.art{max-width:720px;margin:0 auto;padding:70px 0 20px}
+.art h1{font-size:clamp(40px,5.2vw,64px);max-width:none;line-height:1.05}
+.art .dek{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:26px;line-height:1.38;color:var(--ink2);margin-top:20px}
+.art .by{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu);margin:22px 0 40px;padding-bottom:22px;border-bottom:1px solid var(--hair)}
+.art p{font-size:18px;line-height:1.8;color:var(--ink2);margin-bottom:22px}
+.art h2{font-size:34px;line-height:1.15;margin:46px 0 16px}
+.art ul{margin:0 0 22px 20px;color:var(--ink2);font-size:18px;line-height:1.75}
+.art .tbl{margin:8px 0 28px}
+.art .tbl table{min-width:0}
+.pay{border:1px solid var(--gold);border-radius:14px;padding:28px 30px;background:var(--card);margin:34px 0}
+.pay h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:30px;margin-bottom:10px}
+.pay p{font-size:15.5px!important;color:var(--mu)!important;margin-bottom:16px!important}
+.daily{border:1px solid var(--hair);border-radius:14px;background:var(--card);overflow:hidden}
+.daily .hdr{display:flex;justify-content:space-between;align-items:baseline;padding:18px 24px;border-bottom:1px solid var(--hair2)}
+.daily .hdr b{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:28px}
+.daily .hdr span{font-family:"JetBrains Mono",monospace;font-size:11.5px;color:var(--mu)}
+.daily .row{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:15px 24px;border-bottom:1px solid var(--hair)}
+.daily .row:last-child{border-bottom:0}
+.daily .row i{font-style:normal;font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;padding-top:3px}
+.daily .row p{font-size:15px;color:var(--ink2);line-height:1.6}
+.daily .row p span{color:var(--mu)}
+@media(max-width:640px){.daily .row{grid-template-columns:1fr;gap:4px}}
+.bb{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.bb>div{border:1px solid var(--hair);border-radius:14px;background:var(--card);padding:26px 28px}
+.bb h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:30px;margin-bottom:12px}
+.bb ul{margin-left:18px;color:var(--ink2);font-size:15.5px;line-height:1.65}
+.bb li{margin-bottom:9px}
+@media(max-width:800px){.bb{grid-template-columns:1fr}}
+.need{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.need div{border:1px solid var(--hair);border-radius:14px;padding:22px 24px;background:var(--card)}
+.need b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-weight:300;font-size:48px;line-height:1}
+.need span{display:block;color:var(--mu);font-size:14px;margin-top:10px;line-height:1.55}
+@media(max-width:760px){.need{grid-template-columns:1fr}}
+.qn{counter-reset:q;list-style:none;max-width:860px}
+.qn li{counter-increment:q;display:grid;grid-template-columns:46px 1fr;padding:16px 0;border-bottom:1px solid var(--hair)}
+.qn li:before{content:counter(q);font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;color:var(--gold);line-height:1}
+.qn li b{display:block;font-size:16px;font-weight:600;margin-bottom:4px}
+.qn li span{color:var(--mu);font-size:15px;line-height:1.6}
+.pr .amt small{font-family:"JetBrains Mono",monospace;font-size:12px;color:var(--mu)}
+.pr ul{list-style:none;margin-top:14px}
+.pr li{font-size:14px;color:var(--ink2);padding:7px 0;border-top:1px solid var(--hair);line-height:1.5}
+.pr>div.hi{border-color:var(--gold)}
+</style></head><body>
+<nav><div class="w"><a class="lg" href="index.html" style="text-decoration:none">Bio<span>Read</span></a><a class="nv" href="news.html">News</a><a class="nv" href="research.html">Research</a><a class="nv" href="private.html">Private markets</a><a class="nv" href="portfolio.html">Public markets</a><a class="nv" href="models.html">Models</a><a class="nv on" href="benchmarks.html">Benchmarks</a><a class="nv" href="pricing.html">Pricing</a><a class="nb" href="index.html#subscribe">Newsletter</a><button class="nb g" onclick="lg()">Institutional login</button></div></nav><header class="mh"><svg viewBox="-280 -250 560 500" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#C9B899" stroke-linecap="round" aria-hidden="true"><line x1="-136.9" y1="71.5" x2="-139.0" y2="67.4" stroke-opacity="0.12" stroke-width="0.95"/><line x1="-139.0" y1="67.4" x2="-112.4" y2="37.8" stroke-opacity="0.13" stroke-width="1.01"/><line x1="-112.4" y1="37.8" x2="-114.4" y2="-1.0" stroke-opacity="0.13" stroke-width="1.01"/><line x1="-114.4" y1="-1.0" x2="-83.8" y2="-26.6" stroke-opacity="0.13" stroke-width="1.0"/><line x1="-83.8" y1="-26.6" x2="-70.5" y2="-56.2" stroke-opacity="0.12" stroke-width="0.97"/><line x1="-70.5" y1="-56.2" x2="-45.0" y2="-47.0" stroke-opacity="0.11" stroke-width="0.9"/><line x1="-45.0" y1="-47.0" x2="-15.3" y2="-72.5" stroke-opacity="0.1" stroke-width="0.86"/><line x1="-15.3" y1="-72.5" x2="2.0" y2="-80.7" stroke-opacity="0.09" stroke-width="0.82"/><line x1="2.0" y1="-80.7" x2="41.9" y2="-76.6" stroke-opacity="0.08" stroke-width="0.77"/><line x1="41.9" y1="-76.6" x2="46.0" y2="-113.4" stroke-opacity="0.07" stroke-width="0.75"/><line x1="46.0" y1="-113.4" x2="28.6" y2="-126.7" stroke-opacity="0.08" stroke-width="0.78"/><line x1="28.6" y1="-126.7" x2="55.2" y2="-112.4" stroke-opacity="0.1" stroke-width="0.86"/><line x1="55.2" y1="-112.4" x2="93.0" y2="-121.6" stroke-opacity="0.11" stroke-width="0.9"/><line x1="93.0" y1="-121.6" x2="115.5" y2="-97.1" stroke-opacity="0.12" stroke-width="0.94"/><line x1="115.5" y1="-97.1" x2="140.0" y2="-114.4" stroke-opacity="0.13" stroke-width="1.01"/><line x1="140.0" y1="-114.4" x2="160.4" y2="-99.1" stroke-opacity="0.15" stroke-width="1.08"/><line x1="160.4" y1="-99.1" x2="158.4" y2="-62.3" stroke-opacity="0.16" stroke-width="1.14"/><line x1="158.4" y1="-62.3" x2="142.0" y2="-62.3" stroke-opacity="0.18" stroke-width="1.21"/><line x1="142.0" y1="-62.3" x2="143.0" y2="-23.5" stroke-opacity="0.19" stroke-width="1.27"/><line x1="143.0" y1="-23.5" x2="127.7" y2="12.3" stroke-opacity="0.19" stroke-width="1.27"/><line x1="127.7" y1="12.3" x2="93.0" y2="26.6" stroke-opacity="0.19" stroke-width="1.28"/><line x1="93.0" y1="26.6" x2="80.7" y2="63.3" stroke-opacity="0.19" stroke-width="1.28"/><line x1="80.7" y1="63.3" x2="89.9" y2="69.5" stroke-opacity="0.18" stroke-width="1.22"/><line x1="89.9" y1="69.5" x2="93.0" y2="30.7" stroke-opacity="0.16" stroke-width="1.16"/><line x1="93.0" y1="30.7" x2="117.5" y2="-0.0" stroke-opacity="0.16" stroke-width="1.15"/><line x1="117.5" y1="-0.0" x2="104.2" y2="-33.7" stroke-opacity="0.16" stroke-width="1.16"/><line x1="104.2" y1="-33.7" x2="114.4" y2="-68.5" stroke-opacity="0.16" stroke-width="1.16"/><line x1="114.4" y1="-68.5" x2="106.3" y2="-105.2" stroke-opacity="0.16" stroke-width="1.14"/><line x1="106.3" y1="-105.2" x2="87.9" y2="-117.5" stroke-opacity="0.15" stroke-width="1.11"/><line x1="87.9" y1="-117.5" x2="66.4" y2="-145.1" stroke-opacity="0.14" stroke-width="1.04"/><line x1="66.4" y1="-145.1" x2="29.6" y2="-140.0" stroke-opacity="0.13" stroke-width="1.0"/><line x1="29.6" y1="-140.0" x2="17.4" y2="-166.5" stroke-opacity="0.11" stroke-width="0.94"/><line x1="17.4" y1="-166.5" x2="-21.5" y2="-172.7" stroke-opacity="0.11" stroke-width="0.91"/><line x1="-21.5" y1="-172.7" x2="5.1" y2="-219.7" stroke-opacity="0.12" stroke-width="0.95"/><line x1="5.1" y1="-219.7" x2="35.8" y2="-196.2" stroke-opacity="0.12" stroke-width="0.98"/><line x1="35.8" y1="-196.2" x2="27.6" y2="-175.7" stroke-opacity="0.14" stroke-width="1.04"/><line x1="27.6" y1="-175.7" x2="55.2" y2="-158.4" stroke-opacity="0.15" stroke-width="1.11"/><line x1="55.2" y1="-158.4" x2="46.0" y2="-120.6" stroke-opacity="0.16" stroke-width="1.15"/><line x1="46.0" y1="-120.6" x2="63.3" y2="-85.8" stroke-opacity="0.16" stroke-width="1.16"/><line x1="63.3" y1="-85.8" x2="66.4" y2="-60.3" stroke-opacity="0.16" stroke-width="1.12"/><line x1="66.4" y1="-60.3" x2="65.4" y2="-22.5" stroke-opacity="0.15" stroke-width="1.1"/><line x1="65.4" y1="-22.5" x2="82.8" y2="-2.0" stroke-opacity="0.14" stroke-width="1.07"/><line x1="82.8" y1="-2.0" x2="72.5" y2="35.8" stroke-opacity="0.14" stroke-width="1.03"/><line x1="72.5" y1="35.8" x2="101.2" y2="62.3" stroke-opacity="0.13" stroke-width="1.03"/><line x1="101.2" y1="62.3" x2="99.1" y2="82.8" stroke-opacity="0.12" stroke-width="0.97"/><line x1="99.1" y1="82.8" x2="69.5" y2="106.3" stroke-opacity="0.12" stroke-width="0.95"/><line x1="69.5" y1="106.3" x2="46.0" y2="135.9" stroke-opacity="0.12" stroke-width="0.95"/><line x1="46.0" y1="135.9" x2="9.2" y2="123.6" stroke-opacity="0.11" stroke-width="0.92"/><line x1="9.2" y1="123.6" x2="-5.1" y2="133.8" stroke-opacity="0.12" stroke-width="0.95"/><line x1="-5.1" y1="133.8" x2="19.4" y2="109.3" stroke-opacity="0.13" stroke-width="1.03"/><line x1="19.4" y1="109.3" x2="10.2" y2="80.7" stroke-opacity="0.13" stroke-width="1.02"/><line x1="10.2" y1="80.7" x2="-27.6" y2="88.9" stroke-opacity="0.13" stroke-width="0.99"/><line x1="-27.6" y1="88.9" x2="-22.5" y2="87.9" stroke-opacity="0.14" stroke-width="1.06"/><line x1="-22.5" y1="87.9" x2="-5.1" y2="52.1" stroke-opacity="0.15" stroke-width="1.1"/><line x1="-5.1" y1="52.1" x2="-36.8" y2="39.8" stroke-opacity="0.14" stroke-width="1.07"/><line x1="-36.8" y1="39.8" x2="-60.3" y2="54.2" stroke-opacity="0.15" stroke-width="1.07"/><line x1="-60.3" y1="54.2" x2="-41.9" y2="30.7" stroke-opacity="0.16" stroke-width="1.15"/><line x1="-41.9" y1="30.7" x2="-45.0" y2="-0.0" stroke-opacity="0.16" stroke-width="1.15"/><line x1="-45.0" y1="-0.0" x2="-83.8" y2="8.2" stroke-opacity="0.15" stroke-width="1.12"/><line x1="-83.8" y1="8.2" x2="-88.9" y2="11.2" stroke-opacity="0.17" stroke-width="1.17"/><line x1="-88.9" y1="11.2" x2="-70.5" y2="-21.5" stroke-opacity="0.18" stroke-width="1.23"/><line x1="-70.5" y1="-21.5" x2="-87.9" y2="-41.9" stroke-opacity="0.17" stroke-width="1.2"/><line x1="-87.9" y1="-41.9" x2="-123.6" y2="-34.7" stroke-opacity="0.17" stroke-width="1.18"/><line x1="-123.6" y1="-34.7" x2="-116.5" y2="-42.9" stroke-opacity="0.18" stroke-width="1.25"/><line x1="-116.5" y1="-42.9" x2="-111.4" y2="-78.7" stroke-opacity="0.2" stroke-width="1.33"/><line x1="-111.4" y1="-78.7" x2="-99.1" y2="-86.8" stroke-opacity="0.22" stroke-width="1.4"/><line x1="-99.1" y1="-86.8" x2="-76.6" y2="-115.5" stroke-opacity="0.23" stroke-width="1.47"/><line x1="-76.6" y1="-115.5" x2="-52.1" y2="-88.9" stroke-opacity="0.24" stroke-width="1.5"/><line x1="-52.1" y1="-88.9" x2="-50.1" y2="-67.4" stroke-opacity="0.24" stroke-width="1.48"/><line x1="-50.1" y1="-67.4" x2="-23.5" y2="-77.7" stroke-opacity="0.22" stroke-width="1.4"/><line x1="-23.5" y1="-77.7" x2="-38.8" y2="-87.9" stroke-opacity="0.2" stroke-width="1.31"/><line x1="-38.8" y1="-87.9" x2="-32.7" y2="-65.4" stroke-opacity="0.18" stroke-width="1.22"/><line x1="-32.7" y1="-65.4" x2="-32.7" y2="-85.8" stroke-opacity="0.16" stroke-width="1.13"/><line x1="-32.7" y1="-85.8" x2="-32.7" y2="-55.2" stroke-opacity="0.14" stroke-width="1.05"/><line x1="-32.7" y1="-55.2" x2="-10.2" y2="-29.6" stroke-opacity="0.13" stroke-width="0.99"/><line x1="-10.2" y1="-29.6" x2="13.3" y2="-35.8" stroke-opacity="0.11" stroke-width="0.92"/><line x1="13.3" y1="-35.8" x2="19.4" y2="-5.1" stroke-opacity="0.09" stroke-width="0.85"/><line x1="19.4" y1="-5.1" x2="51.1" y2="-5.1" stroke-opacity="0.08" stroke-width="0.78"/><line x1="51.1" y1="-5.1" x2="46.0" y2="29.6" stroke-opacity="0.07" stroke-width="0.72"/><line x1="46.0" y1="29.6" x2="59.3" y2="56.2" stroke-opacity="0.07" stroke-width="0.74"/><line x1="59.3" y1="56.2" x2="67.4" y2="26.6" stroke-opacity="0.08" stroke-width="0.81"/><line x1="67.4" y1="26.6" x2="40.9" y2="15.3" stroke-opacity="0.1" stroke-width="0.88"/><line x1="40.9" y1="15.3" x2="43.9" y2="-16.3" stroke-opacity="0.12" stroke-width="0.95"/><line x1="43.9" y1="-16.3" x2="19.4" y2="-25.5" stroke-opacity="0.13" stroke-width="1.02"/><line x1="19.4" y1="-25.5" x2="17.4" y2="-64.4" stroke-opacity="0.14" stroke-width="1.07"/><line x1="17.4" y1="-64.4" x2="11.2" y2="-73.6" stroke-opacity="0.16" stroke-width="1.12"/><line x1="11.2" y1="-73.6" x2="12.3" y2="-102.2" stroke-opacity="0.18" stroke-width="1.21"/><line x1="12.3" y1="-102.2" x2="47.0" y2="-116.5" stroke-opacity="0.19" stroke-width="1.26"/><line x1="47.0" y1="-116.5" x2="45.0" y2="-120.6" stroke-opacity="0.2" stroke-width="1.33"/><line x1="45.0" y1="-120.6" x2="71.5" y2="-147.1" stroke-opacity="0.22" stroke-width="1.4"/><line x1="71.5" y1="-147.1" x2="90.9" y2="-128.7" stroke-opacity="0.23" stroke-width="1.46"/><line x1="90.9" y1="-128.7" x2="89.9" y2="-92.0" stroke-opacity="0.24" stroke-width="1.48"/><line x1="89.9" y1="-92.0" x2="84.8" y2="-57.2" stroke-opacity="0.24" stroke-width="1.48"/><line x1="84.8" y1="-57.2" x2="78.7" y2="-58.2" stroke-opacity="0.26" stroke-width="1.56"/><line x1="78.7" y1="-58.2" x2="101.2" y2="-26.6" stroke-opacity="0.27" stroke-width="1.63"/><line x1="101.2" y1="-26.6" x2="132.8" y2="-43.9" stroke-opacity="0.27" stroke-width="1.62"/><line x1="132.8" y1="-43.9" x2="122.6" y2="-78.7" stroke-opacity="0.27" stroke-width="1.62"/><line x1="122.6" y1="-78.7" x2="117.5" y2="-62.3" stroke-opacity="0.28" stroke-width="1.69"/><line x1="117.5" y1="-62.3" x2="152.2" y2="-43.9" stroke-opacity="0.3" stroke-width="1.74"/><line x1="152.2" y1="-43.9" x2="169.6" y2="-77.7" stroke-opacity="0.29" stroke-width="1.72"/><line x1="169.6" y1="-77.7" x2="150.2" y2="-98.1" stroke-opacity="0.3" stroke-width="1.75"/><line x1="150.2" y1="-98.1" x2="155.3" y2="-70.5" stroke-opacity="0.31" stroke-width="1.82"/><line x1="155.3" y1="-70.5" x2="155.3" y2="-86.8" stroke-opacity="0.33" stroke-width="1.91"/><line x1="155.3" y1="-86.8" x2="134.9" y2="-119.5" stroke-opacity="0.34" stroke-width="1.95"/><line x1="134.9" y1="-119.5" x2="100.1" y2="-106.3" stroke-opacity="0.34" stroke-width="1.92"/><line x1="100.1" y1="-106.3" x2="75.6" y2="-110.3" stroke-opacity="0.34" stroke-width="1.95"/><line x1="75.6" y1="-110.3" x2="46.0" y2="-85.8" stroke-opacity="0.36" stroke-width="2.0"/><line x1="46.0" y1="-85.8" x2="18.4" y2="-113.4" stroke-opacity="0.36" stroke-width="2.01"/><line x1="18.4" y1="-113.4" x2="31.7" y2="-116.5" stroke-opacity="0.34" stroke-width="1.94"/><line x1="31.7" y1="-116.5" x2="30.7" y2="-77.7" stroke-opacity="0.33" stroke-width="1.89"/><line x1="30.7" y1="-77.7" x2="-6.1" y2="-76.6" stroke-opacity="0.33" stroke-width="1.9"/><line x1="-6.1" y1="-76.6" x2="-17.4" y2="-103.2" stroke-opacity="0.33" stroke-width="1.88"/><line x1="-17.4" y1="-103.2" x2="-1.0" y2="-81.7" stroke-opacity="0.31" stroke-width="1.81"/><line x1="-1.0" y1="-81.7" x2="-19.4" y2="-49.0" stroke-opacity="0.31" stroke-width="1.79"/><line x1="-19.4" y1="-49.0" x2="-53.1" y2="-69.5" stroke-opacity="0.31" stroke-width="1.81"/><line x1="-53.1" y1="-69.5" x2="-49.0" y2="-80.7" stroke-opacity="0.3" stroke-width="1.76"/><line x1="-49.0" y1="-80.7" x2="-39.8" y2="-45.0" stroke-opacity="0.28" stroke-width="1.69"/><line x1="-39.8" y1="-45.0" x2="-70.5" y2="-30.7" stroke-opacity="0.29" stroke-width="1.7"/><line x1="-70.5" y1="-30.7" x2="-94.0" y2="-57.2" stroke-opacity="0.29" stroke-width="1.7"/><line x1="-94.0" y1="-57.2" x2="-80.7" y2="-46.0" stroke-opacity="0.27" stroke-width="1.63"/><line x1="-80.7" y1="-46.0" x2="-85.8" y2="-8.2" stroke-opacity="0.26" stroke-width="1.59"/><line x1="-85.8" y1="-8.2" x2="-121.6" y2="-15.3" stroke-opacity="0.27" stroke-width="1.63"/><line x1="-121.6" y1="-15.3" x2="-131.8" y2="-29.6" stroke-opacity="0.26" stroke-width="1.6"/><line x1="-131.8" y1="-29.6" x2="-118.5" y2="2.0" stroke-opacity="0.25" stroke-width="1.53"/><line x1="-118.5" y1="2.0" x2="-135.9" y2="25.5" stroke-opacity="0.25" stroke-width="1.54"/><line x1="-135.9" y1="25.5" x2="-169.6" y2="7.2" stroke-opacity="0.26" stroke-width="1.56"/><line x1="-169.6" y1="7.2" x2="-163.5" y2="11.2" stroke-opacity="0.24" stroke-width="1.5"/><line x1="-163.5" y1="11.2" x2="-154.3" y2="49.0" stroke-opacity="0.23" stroke-width="1.46"/><line x1="-154.3" y1="49.0" x2="-120.6" y2="43.9" stroke-opacity="0.23" stroke-width="1.44"/><line x1="-120.6" y1="43.9" x2="-86.8" y2="60.3" stroke-opacity="0.22" stroke-width="1.42"/><line x1="-86.8" y1="60.3" x2="-54.2" y2="38.8" stroke-opacity="0.23" stroke-width="1.43"/><line x1="-54.2" y1="38.8" x2="-32.7" y2="70.5" stroke-opacity="0.23" stroke-width="1.44"/><line x1="-32.7" y1="70.5" x2="2.0" y2="53.1" stroke-opacity="0.23" stroke-width="1.46"/><line x1="2.0" y1="53.1" x2="-1.0" y2="30.7" stroke-opacity="0.24" stroke-width="1.51"/><line x1="-1.0" y1="30.7" x2="34.7" y2="23.5" stroke-opacity="0.26" stroke-width="1.57"/><line x1="34.7" y1="23.5" x2="58.2" y2="-7.2" stroke-opacity="0.27" stroke-width="1.61"/><line x1="58.2" y1="-7.2" x2="73.6" y2="-7.2" stroke-opacity="0.26" stroke-width="1.57"/><line x1="73.6" y1="-7.2" x2="37.8" y2="-14.3" stroke-opacity="0.24" stroke-width="1.5"/><line x1="37.8" y1="-14.3" x2="30.7" y2="-43.9" stroke-opacity="0.24" stroke-width="1.51"/><line x1="30.7" y1="-43.9" x2="42.9" y2="-76.6" stroke-opacity="0.25" stroke-width="1.52"/><line x1="42.9" y1="-76.6" x2="48.0" y2="-108.3" stroke-opacity="0.25" stroke-width="1.53"/><line x1="48.0" y1="-108.3" x2="31.7" y2="-141.0" stroke-opacity="0.25" stroke-width="1.53"/><line x1="31.7" y1="-141.0" x2="37.8" y2="-164.5" stroke-opacity="0.25" stroke-width="1.56"/><line x1="37.8" y1="-164.5" x2="66.4" y2="-159.4" stroke-opacity="0.27" stroke-width="1.64"/><line x1="66.4" y1="-159.4" x2="46.0" y2="-172.7" stroke-opacity="0.29" stroke-width="1.72"/><line x1="46.0" y1="-172.7" x2="77.7" y2="-175.7" stroke-opacity="0.31" stroke-width="1.79"/><line x1="77.7" y1="-175.7" x2="77.7" y2="-215.6" stroke-opacity="0.32" stroke-width="1.83"/><line x1="77.7" y1="-215.6" x2="58.2" y2="-230.9" stroke-opacity="0.33" stroke-width="1.87"/><line x1="58.2" y1="-230.9" x2="20.4" y2="-235.0" stroke-opacity="0.33" stroke-width="1.9"/><line x1="20.4" y1="-235.0" x2="21.5" y2="-210.5" stroke-opacity="0.32" stroke-width="1.84"/><line x1="21.5" y1="-210.5" x2="9.2" y2="-173.7" stroke-opacity="0.31" stroke-width="1.8"/><line x1="9.2" y1="-173.7" x2="20.4" y2="-146.1" stroke-opacity="0.3" stroke-width="1.75"/><line x1="20.4" y1="-146.1" x2="-1.0" y2="-135.9" stroke-opacity="0.28" stroke-width="1.68"/><line x1="-1.0" y1="-135.9" x2="3.1" y2="-100.1" stroke-opacity="0.27" stroke-width="1.61"/><line x1="3.1" y1="-100.1" x2="-9.2" y2="-83.8" stroke-opacity="0.25" stroke-width="1.54"/><line x1="-9.2" y1="-83.8" x2="-11.2" y2="-45.0" stroke-opacity="0.24" stroke-width="1.49"/><line x1="-11.2" y1="-45.0" x2="6.1" y2="-34.7" stroke-opacity="0.23" stroke-width="1.44"/><line x1="6.1" y1="-34.7" x2="-11.2" y2="-11.2" stroke-opacity="0.21" stroke-width="1.35"/><line x1="-11.2" y1="-11.2" x2="-2.0" y2="24.5" stroke-opacity="0.2" stroke-width="1.33"/><line x1="-2.0" y1="24.5" x2="17.4" y2="31.7" stroke-opacity="0.2" stroke-width="1.3"/><line x1="17.4" y1="31.7" x2="15.3" y2="66.4" stroke-opacity="0.18" stroke-width="1.23"/><line x1="15.3" y1="66.4" x2="-15.3" y2="85.8" stroke-opacity="0.18" stroke-width="1.23"/><line x1="-15.3" y1="85.8" x2="-5.1" y2="111.4" stroke-opacity="0.19" stroke-width="1.29"/><line x1="-5.1" y1="111.4" x2="-25.5" y2="139.0" stroke-opacity="0.2" stroke-width="1.3"/><line x1="-25.5" y1="139.0" x2="1.0" y2="139.0" stroke-opacity="0.18" stroke-width="1.24"/><line x1="1.0" y1="139.0" x2="33.7" y2="140.0" stroke-opacity="0.18" stroke-width="1.23"/><line x1="33.7" y1="140.0" x2="56.2" y2="171.7" stroke-opacity="0.19" stroke-width="1.27"/><line x1="56.2" y1="171.7" x2="55.2" y2="190.0" stroke-opacity="0.2" stroke-width="1.33"/><line x1="55.2" y1="190.0" x2="92.0" y2="177.8" stroke-opacity="0.21" stroke-width="1.38"/><line x1="92.0" y1="177.8" x2="79.7" y2="140.0" stroke-opacity="0.21" stroke-width="1.38"/><line x1="79.7" y1="140.0" x2="50.1" y2="147.1" stroke-opacity="0.22" stroke-width="1.41"/><line x1="50.1" y1="147.1" x2="75.6" y2="161.4" stroke-opacity="0.24" stroke-width="1.48"/><line x1="75.6" y1="161.4" x2="98.1" y2="128.7" stroke-opacity="0.24" stroke-width="1.51"/><line x1="98.1" y1="128.7" x2="67.4" y2="107.3" stroke-opacity="0.25" stroke-width="1.52"/><line x1="67.4" y1="107.3" x2="64.4" y2="124.7" stroke-opacity="0.26" stroke-width="1.58"/><line x1="64.4" y1="124.7" x2="54.2" y2="109.3" stroke-opacity="0.28" stroke-width="1.66"/><line x1="54.2" y1="109.3" x2="31.7" y2="84.8" stroke-opacity="0.28" stroke-width="1.67"/><line x1="31.7" y1="84.8" x2="17.4" y2="115.5" stroke-opacity="0.27" stroke-width="1.61"/><line x1="17.4" y1="115.5" x2="-15.3" y2="129.8" stroke-opacity="0.27" stroke-width="1.61"/><line x1="-15.3" y1="129.8" x2="-9.2" y2="166.5" stroke-opacity="0.27" stroke-width="1.65"/><line x1="-9.2" y1="166.5" x2="-39.8" y2="179.8" stroke-opacity="0.27" stroke-width="1.63"/><line x1="-39.8" y1="179.8" x2="-21.5" y2="164.5" stroke-opacity="0.26" stroke-width="1.56"/><line x1="-21.5" y1="164.5" x2="10.2" y2="187.0" stroke-opacity="0.25" stroke-width="1.52"/><line x1="10.2" y1="187.0" x2="-5.1" y2="220.7" stroke-opacity="0.24" stroke-width="1.5"/><line x1="-79.7" y1="165.5" x2="-84.8" y2="131.8" stroke-opacity="0.23" stroke-width="1.46"/><line x1="-84.8" y1="131.8" x2="-107.3" y2="115.5" stroke-opacity="0.23" stroke-width="1.47"/><line x1="-107.3" y1="115.5" x2="-105.2" y2="79.7" stroke-opacity="0.25" stroke-width="1.53"/><line x1="-105.2" y1="79.7" x2="-95.0" y2="99.1" stroke-opacity="0.26" stroke-width="1.6"/><line x1="-95.0" y1="99.1" x2="-58.2" y2="101.2" stroke-opacity="0.27" stroke-width="1.62"/><line x1="-58.2" y1="101.2" x2="-55.2" y2="62.3" stroke-opacity="0.27" stroke-width="1.61"/><line x1="-55.2" y1="62.3" x2="-63.3" y2="64.4" stroke-opacity="0.28" stroke-width="1.66"/><line x1="-63.3" y1="64.4" x2="-31.7" y2="86.8" stroke-opacity="0.29" stroke-width="1.72"/><line x1="-31.7" y1="86.8" x2="-10.2" y2="63.3" stroke-opacity="0.29" stroke-width="1.69"/><line x1="-10.2" y1="63.3" x2="-22.5" y2="32.7" stroke-opacity="0.28" stroke-width="1.69"/><line x1="-22.5" y1="32.7" x2="-12.3" y2="51.1" stroke-opacity="0.3" stroke-width="1.77"/><line x1="-12.3" y1="51.1" x2="23.5" y2="59.3" stroke-opacity="0.31" stroke-width="1.79"/><line x1="23.5" y1="59.3" x2="27.6" y2="22.5" stroke-opacity="0.3" stroke-width="1.75"/><line x1="27.6" y1="22.5" x2="18.4" y2="7.2" stroke-opacity="0.31" stroke-width="1.78"/><line x1="18.4" y1="7.2" x2="47.0" y2="29.6" stroke-opacity="0.32" stroke-width="1.85"/><line x1="47.0" y1="29.6" x2="70.5" y2="17.4" stroke-opacity="0.32" stroke-width="1.83"/><line x1="70.5" y1="17.4" x2="61.3" y2="-19.4" stroke-opacity="0.31" stroke-width="1.81"/><line x1="61.3" y1="-19.4" x2="66.4" y2="-14.3" stroke-opacity="0.33" stroke-width="1.87"/><line x1="66.4" y1="-14.3" x2="101.2" y2="2.0" stroke-opacity="0.34" stroke-width="1.92"/><line x1="101.2" y1="2.0" x2="112.4" y2="-28.6" stroke-opacity="0.33" stroke-width="1.88"/><line x1="112.4" y1="-28.6" x2="111.4" y2="-10.2" stroke-opacity="0.31" stroke-width="1.8"/><line x1="111.4" y1="-10.2" x2="128.7" y2="23.5" stroke-opacity="0.3" stroke-width="1.77"/><line x1="128.7" y1="23.5" x2="102.2" y2="52.1" stroke-opacity="0.3" stroke-width="1.78"/><line x1="102.2" y1="52.1" x2="101.2" y2="83.8" stroke-opacity="0.31" stroke-width="1.8"/><line x1="101.2" y1="83.8" x2="115.5" y2="116.5" stroke-opacity="0.31" stroke-width="1.81"/><line x1="115.5" y1="116.5" x2="132.8" y2="95.0" stroke-opacity="0.3" stroke-width="1.74"/><line x1="132.8" y1="95.0" x2="167.6" y2="110.3" stroke-opacity="0.29" stroke-width="1.72"/><line x1="167.6" y1="110.3" x2="155.3" y2="147.1" stroke-opacity="0.29" stroke-width="1.73"/><line x1="155.3" y1="147.1" x2="160.4" y2="172.7" stroke-opacity="0.28" stroke-width="1.68"/><line x1="160.4" y1="172.7" x2="129.8" y2="182.9" stroke-opacity="0.27" stroke-width="1.61"/><line x1="129.8" y1="182.9" x2="128.7" y2="218.7" stroke-opacity="0.26" stroke-width="1.6"/><line x1="128.7" y1="218.7" x2="127.7" y2="201.3" stroke-opacity="0.28" stroke-width="1.68"/><line x1="127.7" y1="201.3" x2="100.1" y2="174.7" stroke-opacity="0.29" stroke-width="1.71"/><line x1="100.1" y1="174.7" x2="77.7" y2="204.3" stroke-opacity="0.28" stroke-width="1.67"/><line x1="77.7" y1="204.3" x2="82.8" y2="225.8" stroke-opacity="0.29" stroke-width="1.7"/><line x1="82.8" y1="225.8" x2="72.5" y2="195.2" stroke-opacity="0.3" stroke-width="1.78"/><line x1="72.5" y1="195.2" x2="36.8" y2="195.2" stroke-opacity="0.3" stroke-width="1.78"/><line x1="36.8" y1="195.2" x2="34.7" y2="234.0" stroke-opacity="0.3" stroke-width="1.75"/><line x1="34.7" y1="234.0" x2="40.9" y2="235.0" stroke-opacity="0.31" stroke-width="1.81"/><line x1="40.9" y1="235.0" x2="15.3" y2="204.3" stroke-opacity="0.32" stroke-width="1.87"/><line x1="15.3" y1="204.3" x2="42.9" y2="186.0" stroke-opacity="0.33" stroke-width="1.9"/><line x1="42.9" y1="186.0" x2="29.6" y2="151.2" stroke-opacity="0.34" stroke-width="1.95"/><line x1="29.6" y1="151.2" x2="48.0" y2="118.5" stroke-opacity="0.34" stroke-width="1.95"/><line x1="48.0" y1="118.5" x2="62.3" y2="95.0" stroke-opacity="0.35" stroke-width="1.97"/><line x1="62.3" y1="95.0" x2="38.8" y2="70.5" stroke-opacity="0.36" stroke-width="2.04"/><line x1="38.8" y1="70.5" x2="51.1" y2="32.7" stroke-opacity="0.37" stroke-width="2.06"/><line x1="51.1" y1="32.7" x2="58.2" y2="21.5" stroke-opacity="0.38" stroke-width="2.12"/><line x1="58.2" y1="21.5" x2="26.6" y2="-3.1" stroke-opacity="0.39" stroke-width="2.17"/><line x1="26.6" y1="-3.1" x2="-1.0" y2="22.5" stroke-opacity="0.4" stroke-width="2.18"/><line x1="-1.0" y1="22.5" x2="-31.7" y2="4.1" stroke-opacity="0.4" stroke-width="2.18"/><line x1="-31.7" y1="4.1" x2="-14.3" y2="6.1" stroke-opacity="0.38" stroke-width="2.11"/><line x1="-14.3" y1="6.1" x2="-3.1" y2="42.9" stroke-opacity="0.37" stroke-width="2.07"/><line x1="-3.1" y1="42.9" x2="-40.9" y2="54.2" stroke-opacity="0.37" stroke-width="2.09"/><line x1="-40.9" y1="54.2" x2="-49.0" y2="38.8" stroke-opacity="0.37" stroke-width="2.05"/><line x1="-49.0" y1="38.8" x2="-17.4" y2="53.1" stroke-opacity="0.35" stroke-width="1.97"/><line x1="-17.4" y1="53.1" x2="-24.5" y2="88.9" stroke-opacity="0.35" stroke-width="1.97"/><line x1="-24.5" y1="88.9" x2="-61.3" y2="88.9" stroke-opacity="0.35" stroke-width="1.97"/><line x1="-61.3" y1="88.9" x2="-51.1" y2="78.7" stroke-opacity="0.33" stroke-width="1.91"/><line x1="-51.1" y1="78.7" x2="-22.5" y2="105.2" stroke-opacity="0.32" stroke-width="1.86"/><line x1="-22.5" y1="105.2" x2="-48.0" y2="134.9" stroke-opacity="0.33" stroke-width="1.87"/><line x1="-48.0" y1="134.9" x2="-41.9" y2="166.5" stroke-opacity="0.32" stroke-width="1.85"/><line x1="-41.9" y1="166.5" x2="-79.7" y2="173.7" stroke-opacity="0.31" stroke-width="1.81"/><line x1="-79.7" y1="173.7" x2="-90.9" y2="145.1" stroke-opacity="0.3" stroke-width="1.77"/><line x1="-90.9" y1="145.1" x2="-128.7" y2="144.1" stroke-opacity="0.3" stroke-width="1.76"/><line x1="-128.7" y1="144.1" x2="-115.5" y2="133.8" stroke-opacity="0.31" stroke-width="1.82"/><line x1="-115.5" y1="133.8" x2="-97.1" y2="101.2" stroke-opacity="0.32" stroke-width="1.86"/><line x1="-97.1" y1="101.2" x2="-116.5" y2="68.5" stroke-opacity="0.32" stroke-width="1.85"/><line x1="-116.5" y1="68.5" x2="-135.9" y2="46.0" stroke-opacity="0.32" stroke-width="1.83"/><line x1="-135.9" y1="46.0" x2="-119.5" y2="11.2" stroke-opacity="0.31" stroke-width="1.79"/><line x1="-119.5" y1="11.2" x2="-150.2" y2="-4.1" stroke-opacity="0.31" stroke-width="1.8"/><line x1="-150.2" y1="-4.1" x2="-134.9" y2="12.3" stroke-opacity="0.33" stroke-width="1.87"/><line x1="-134.9" y1="12.3" x2="-98.1" y2="4.1" stroke-opacity="0.33" stroke-width="1.9"/><line x1="-98.1" y1="4.1" x2="-106.3" y2="-33.7" stroke-opacity="0.33" stroke-width="1.88"/><line x1="-106.3" y1="-33.7" x2="-127.7" y2="-35.8" stroke-opacity="0.34" stroke-width="1.91"/><line x1="-127.7" y1="-35.8" x2="-97.1" y2="-21.5" stroke-opacity="0.35" stroke-width="1.99"/><line x1="-97.1" y1="-21.5" x2="-70.5" y2="-45.0" stroke-opacity="0.35" stroke-width="1.99"/><line x1="-70.5" y1="-45.0" x2="-92.0" y2="-77.7" stroke-opacity="0.35" stroke-width="1.97"/><line x1="-92.0" y1="-77.7" x2="-87.9" y2="-76.6" stroke-opacity="0.36" stroke-width="2.04"/></svg><div class="w"><p class="eb">Free benchmarks</p><h1>Four numbers anyone can check</h1>
+<p class="sub">Free, updated on a schedule, and built to be quoted. Each one points at the same question: where is the bottleneck in AI drug development right now?</p></div></header>
+<div class="sn"><div class="w"><a href="#monkey">Lab Monkey Price Index</a><a href="#revenue">AI Revenue Index</a><a href="#scorecard">Startup Scorecard</a><a href="#scaling">Scaling Table</a></div></div>
+<div class="w">
+<section class="s" id="monkey"><p class="lab">Lab Monkey Price Index</p><h2 class="h">One cynomolgus macaque: ¥81.5k at the trough, ¥260k in November</h2>
+<p class="lead">The single price that tells you where drug development is short. Toxicity is a whole-body question, and for antibodies it is still answered in monkeys. Breeding takes five to seven years, so supply cannot respond to a jump in demand.</p>
+<div class="chart"><svg viewBox="0 0 760 300" role="img" aria-label="Price of one cynomolgus macaque, thousand yuan, 2024 to 2026: from 81.5 at the trough to 260 in November 2026"><line x1="50" x2="740" y1="270" y2="270" stroke="rgba(239,231,219,.09)"/><text x="42" y="274" text-anchor="end" fill="#8E8377" font-size="11" font-family="JetBrains Mono">0</text><line x1="50" x2="740" y1="192" y2="192" stroke="rgba(239,231,219,.09)"/><text x="42" y="196" text-anchor="end" fill="#8E8377" font-size="11" font-family="JetBrains Mono">100</text><line x1="50" x2="740" y1="114" y2="114" stroke="rgba(239,231,219,.09)"/><text x="42" y="118" text-anchor="end" fill="#8E8377" font-size="11" font-family="JetBrains Mono">200</text><line x1="50" x2="740" y1="36" y2="36" stroke="rgba(239,231,219,.09)"/><text x="42" y="40" text-anchor="end" fill="#8E8377" font-size="11" font-family="JetBrains Mono">300</text><text x="229" y="292" text-anchor="middle" fill="#8E8377" font-size="11" font-family="JetBrains Mono">2025</text><text x="484" y="292" text-anchor="middle" fill="#8E8377" font-size="11" font-family="JetBrains Mono">2026</text><text x="740" y="292" text-anchor="middle" fill="#8E8377" font-size="11" font-family="JetBrains Mono">2027</text><path d="M101.1,206.3 L326.0,198.1 L474.2,190.3 L538.1,167.7 L602.0,130.9 L709.3,66.9" fill="none" stroke="#B99A6B" stroke-width="2.2"/><line x1="709.3" x2="709.3" y1="98.1" y2="35.6" stroke="#D1784E" stroke-width="2" stroke-dasharray="3 3"/><circle cx="709.3" cy="35.6" r="3.5" fill="none" stroke="#D1784E"/><text x="701.3" y="39.6" fill="#D1784E" font-size="11" font-family="JetBrains Mono" text-anchor="end">some quotes ¥300k</text><circle cx="101.1" cy="206.3" r="4" fill="#B99A6B"/><circle cx="326.0" cy="198.1" r="4" fill="#B99A6B"/><circle cx="474.2" cy="190.3" r="4" fill="#B99A6B"/><circle cx="538.1" cy="167.7" r="4" fill="#B99A6B"/><circle cx="602.0" cy="130.9" r="4" fill="#B99A6B"/><circle cx="709.3" cy="66.9" r="4" fill="#B99A6B"/><text x="109.1" y="196.3" fill="#EFE7DB" font-size="12" font-family="JetBrains Mono" text-anchor="start">¥81.5k</text><text x="334.0" y="188.1" fill="#EFE7DB" font-size="12" font-family="JetBrains Mono" text-anchor="start">¥92k</text><text x="482.2" y="180.3" fill="#EFE7DB" font-size="12" font-family="JetBrains Mono" text-anchor="start">¥102k</text><text x="546.1" y="157.7" fill="#EFE7DB" font-size="12" font-family="JetBrains Mono" text-anchor="start">¥131k</text><text x="610.0" y="120.9" fill="#EFE7DB" font-size="12" font-family="JetBrains Mono" text-anchor="start">¥178k</text><text x="701.3" y="56.9" fill="#EFE7DB" font-size="12" font-family="JetBrains Mono" text-anchor="end">¥260k</text></svg></div>
+<div class="tw tbl"><table><thead><tr><th>When</th><th>Price per animal</th><th>Source</th></tr></thead><tbody><tr><td>Trough, 2023–24</td><td class="m">¥81,500</td><td class="dim">Industry quotes</td></tr><tr><td>May 2025</td><td class="m">¥92,000</td><td class="dim">Industry quotes</td></tr><tr><td>Mar 2026</td><td class="m">¥131,000</td><td class="dim">Public procurement, 450 animals</td></tr><tr><td>Jun 2026</td><td class="m">¥178,000</td><td class="dim">Public procurement, 40 animals for ¥7.12M</td></tr><tr><td>Nov 2026</td><td class="m">¥220,000–260,000</td><td class="dim">Market quotes, SPF adults; some quotes at ¥300,000</td></tr></tbody></table></div>
+<div class="acc" style="margin-top:14px"><div><h3>Free</h3><p>One number a month and the line above. Subscribers get it every Monday in The Weekly Read.</p><h3 style="margin-top:18px">In the Bottleneck Model</h3><p>Prices by source and by grade, herd sizes on one consistent basis, who breeds their own, and what each ¥10,000 move does to listed breeders’ earnings.</p></div>
+<div><h3>What would break the trend</h3><p>Government purchase prices falling twice in a row. Listed breeders’ quarterly revaluation gains shrinking. The FDA finalising its draft plan to reduce monkey studies for antibodies.</p><p style="margin-top:10px">In the US, a cynomolgus monkey now sells for $11,000–35,000, against a few thousand before the pandemic.</p></div></div></section>
+<section class="s" id="revenue"><p class="lab">AI Revenue Index</p><h2 class="h">Everyone talks about AI revenue. One company reports it.</h2><div class="tw tbl"><table><thead><tr><th>Company</th><th>Ticker</th><th>AI revenue</th><th>Growth</th><th>Note</th></tr></thead><tbody><tr><td><b>Twist Bioscience</b></td><td class="m">TWST</td><td class="m">$59.1M</td><td class="m">+175%</td><td class="dim">Guides to about $100M next fiscal year</td></tr><tr><td><b>Ginkgo Bioworks</b></td><td class="m">DNA</td><td class="m">Not disclosed</td><td class="m">—</td><td class="dim">OpenAI collaboration has no dollar figure in any filing</td></tr><tr><td><b>Insilico Medicine</b></td><td class="m">3696.HK</td><td class="m">Not disclosed</td><td class="m">—</td><td class="dim">Reports revenue; does not break out AI customers</td></tr><tr><td><b>XtalPi</b></td><td class="m">2228.HK</td><td class="m">Not disclosed</td><td class="m">—</td><td class="dim"></td></tr><tr><td><b>PeptiDream</b></td><td class="m">4587.T</td><td class="m">Not disclosed</td><td class="m">—</td><td class="dim">81% of revenue is radiopharmaceutical product sales</td></tr><tr><td><b>Schrödinger</b></td><td class="m">SDGR</td><td class="m">Not disclosed</td><td class="m">—</td><td class="dim">Software revenue; no AI-customer line</td></tr></tbody></table></div><p class="note">Updated each reporting season. A company joins the index the first quarter it discloses revenue from AI customers.</p></section>
+<section class="s" id="scorecard"><p class="lab">Startup Scorecard</p><h2 class="h">Five questions before anyone talks about price</h2>
+<p class="lead">Every private AI drug company we track is scored on the same five questions, from public evidence only. Scores are published twice a year. Nobody pays to be scored, and nobody can pay to change a score.</p>
+<ol class="qn"><li><div><b>Does it have its own experimental data?</b><span>Models alone are copied within a year. Proprietary data is not.</span></div></li><li><div><b>Has anyone on the team taken a drug to market?</b><span>The most common gap in teams spun out of AI labs.</span></div></li><li><div><b>Apart from the model, which drugs is the money going into?</b><span>A platform with no drug of its own sells software. Software is the thin part of the profit.</span></div></li><li><div><b>How much of the announced partnership money has arrived?</b><span>Upfronts are real. Milestones are a forecast.</span></div></li><li><div><b>If the platform were free, would pharma use it?</b><span>If not, no price will work either.</span></div></li></ol>
+<p class="note">First edition: March 2027.</p></section>
+<section class="s" id="scaling"><p class="lab">Scaling Table</p><h2 class="h">Where compute wins in medicine</h2>
+<p class="lead">A scaling law is a table worked out in advance: what an industry should add, how much more accurate ten times more buys, and where it stops paying. Compute buys the tries; a fast check decides whether they count. Where one exists, compute has already won. Every industry is filling in its row. This is medicine’s.</p>
+<div class="tw tbl"><table><thead><tr><th>Stage</th><th>The check</th><th>How long to know</th><th>Has compute won?</th></tr></thead><tbody><tr><td><b>Chemistry</b><br><span class="dim">Does it bind?</span></td><td>A binding assay: one number</td><td class="m">About 3 weeks</td><td><span class="pill f">Yes</span><br>15,000–100,000 designs per target in 2022<a class="sr" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9117152/" target="_blank" rel="noopener">1</a>; about 15 in 2025, with binders on 6 of 10 new targets<a class="sr" href="https://www.biorxiv.org/content/10.1101/2025.11.20.689494.full.pdf" target="_blank" rel="noopener">2</a></td></tr><tr><td><b>Choosing the target</b><br><span class="dim">Is it the cause?</span></td><td>Human genetics, then trials</td><td class="m">Years</td><td><span class="pill p">Barely</span><br>Only 4.8% of target–indication pairs in trials have genetic support<a class="sr" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11096124/" target="_blank" rel="noopener">3</a></td></tr><tr><td><b>Proof in people</b><br><span class="dim">Is it safe? Does it work?</span></td><td>Animal toxicology, then Phases 1–3</td><td class="m">5–10 years</td><td><span class="pill p">No</span><br>Trials are about 68% of development cost<a class="sr" href="https://aspe.hhs.gov/reports/drug-development" target="_blank" rel="noopener">4</a>. The fastest gains came from regulators accepting earlier readouts</td></tr></tbody></table></div>
+<p class="note">Updated quarterly. When a cell changes colour, it is news.</p></section>
+</div><footer class="f2"><div class="w" style="display:block">
+<div class="fc">
+<div><h4>MODELS</h4><a href="bottleneck.html">Bottleneck Model</a><a href="private.html">Private Markets</a><a href="clinical.html">Clinical Tracker</a><a href="deals.html">Deal Ledger</a><a href="compute.html">Compute &amp; Data</a></div>
+<div><h4>COVERAGE</h4><a href="private.html#companies">Private companies</a><a href="portfolio.html">$1M Model Portfolio</a></div>
+<div><h4>FREE</h4><a href="news.html">Daily news &amp; data</a><a href="benchmarks.html#monkey">Lab Monkey Price Index</a><a href="benchmarks.html#revenue">AI Revenue Index</a><a href="benchmarks.html#scorecard">Startup Scorecard</a><a href="benchmarks.html#scaling">Scaling Table</a></div>
+<div><h4>RESEARCH</h4><a href="research.html#daily">The Daily</a><a href="research.html#weekly">The Weekly Read</a><a href="monkey.html">The monkey is the CoWoS of AI drug discovery</a></div>
+<div><h4>ACCESS</h4><a href="#login" onclick="lg();return false">Institutional login</a><a href="api.html">API</a><a href="pricing.html">Pricing</a><a href="advisory.html">Advisory</a></div>
+</div>
+<p class="fine" style="margin-top:34px">BioRead is independent research on AI in biology and drug development, private and public. Edited by Emily Liu. Every figure links to a filing, a register record or a named report; reported figures that the company has not confirmed are marked. Research only, not investment advice. BioRead or people we work with may hold securities discussed. Scores and ratings are never paid for. &copy; 2026 BioRead.</p>
+</div></footer><dialog id="dlg"><div class="in">
+<h3>Institutional login</h3>
+<p>Sign in with your work email. Subscribers to the newsletter sign in from the newsletter itself.</p>
+<input type="email" id="lem" placeholder="you@firm.com" oninput="rt()">
+<div id="dest"></div>
+<div class="row"><button class="g" onclick="document.getElementById('dlg').close()">Continue</button>
+<button onclick="document.getElementById('dlg').close()">Cancel</button></div>
+<p style="margin-top:14px;font-size:12px">Preview. Accounts open January 2027.</p>
+</div></dialog>
+<script>
+function lg(){rt();document.getElementById('dlg').showModal()}
+function rt(){const v=document.getElementById('lem').value.trim().toLowerCase(),d=document.getElementById('dest');
+ if(!v.includes('@')){d.textContent='Enter your work email to see where you will land.';return}
+ const dom=v.split('@')[1]||'';
+ d.innerHTML='Recognised as an <b>institutional subscriber</b>.<br>You go to <b>The Daily</b>, your models, downloads and the API.'}
+function sub(e,k){e.preventDefault();const m=e.target.querySelector('input[type=email]').value,p=e.target.querySelector('.said');if(k==='Subscribe'){window.open('https://bioread.substack.com/subscribe?email='+encodeURIComponent(m),'_blank');if(p)p.textContent='Opening Substack to confirm your subscription.';return}location.href='mailto:contact@bioread.ai?subject='+encodeURIComponent(k)+'&body='+encodeURIComponent('Company, and the decision you are making:\n\n\nReply to: '+m);if(p)p.textContent='Your mail app should open with a message ready to send. If it does not, write to contact@bioread.ai.'}
+if(location.hash==='#login')lg();
+</script><script defer src="/_vercel/insights/script.js"></script></body></html>
