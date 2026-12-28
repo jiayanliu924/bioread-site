@@ -1,16 +1,157 @@
 {
-  "updated": "2026-12-27",
-  "items": [
-    {"date": "2026-12-18", "cat": "AI drugs", "title": "An audit counts 107 AI-derived molecules in human trials; about 79% are small molecules", "why": "Most AI drugs so far are not the antibodies that lean hardest on monkey testing.", "source": "AI Chemistry (MDPI)", "url": "https://www.mdpi.com/3042-6723/1/4/23"},
-    {"date": "2026-12-04", "cat": "Lab capacity", "title": "China lab-monkey quotes sit mostly between ¥220,000 and ¥260,000 per animal", "why": "Asking prices, not deals. The last government award we found was ¥188,000 in August.", "source": "21st Century Business Herald", "url": "https://m.21jingji.com/article/20261204/herald/5016ca090ae31ae7756af427f17f27e0.html"},
-    {"date": "2026-11-30", "cat": "Pipeline", "title": "China ran 22.5% of industry-sponsored clinical trials in 2025, up from 8.3% in 2018", "why": "More trials starting in China means more preclinical safety work there.", "source": "EFPIA pipeline review", "url": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/pipeline-review-2026/"},
-    {"date": "2026-11-29", "cat": "Deals", "title": "China-origin assets were about half of big-pharma licensing deals with $50M+ upfront in the first nine months of 2026", "why": "J.P. Morgan's count of DealForma data, as relayed by an industry blog.", "source": "Bioinfometrics", "url": "https://blog.bioinfometrics.com/china-origin-licensing-share-big-pharma-upfronts"},
-    {"date": "2026-11-28", "cat": "Lab capacity", "title": "A Chinese breeder is building and planning new monkey bases for roughly 11,000–13,000 animals", "why": "New breeding capacity takes years to turn into study-age animals.", "source": "Yicai via Sina", "url": "https://news.sina.com.cn/o/2026-11-28/doc-inkahkvi2661836.shtml"},
-    {"date": "2026-11-04", "cat": "Lab capacity", "title": "Charles River's discovery and safety bookings rose 32% in Q3; its own farms cover about 80% of the monkeys it uses", "why": "Strong demand for monkey studies of biologics, against a weak quarter a year earlier.", "source": "Charles River Q3 call", "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/charles-river-crl-q3-2026-earnings-call-transcript/"},
-    {"date": "2026-10-29", "cat": "Lab capacity", "title": "JOINN: a gain on biological assets, mainly monkeys, equalled about 93% of nine-month profit", "why": "Lab services and other operations contributed about RMB 14.6 million.", "source": "JOINN Q3 2026 report", "url": "https://stockmc.xueqiu.com/202610/603127_20261029_9G5U.pdf"},
-    {"date": "2026-10", "cat": "Supply", "title": "Regulators say Cambodia has still not cleaned up its monkey export trade", "why": "Cambodia is a key source of research monkeys for the US and, now, China.", "source": "Mongabay", "url": "https://news.mongabay.com/2026/10/cambodia-was-told-to-clean-up-its-monkey-trade-regulators-say-it-still-hasnt/"},
-    {"date": "2026-09-22", "cat": "Regulation", "title": "FDA rule swaps \"animal\" for \"nonclinical\" in drug regulations, effective Feb 4, 2027 unless it draws significant objections", "why": "Wording only. It adds no new testing requirement.", "source": "Federal Register", "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology"},
-    {"date": "2026-08-31", "cat": "Regulation", "title": "China's drug regulator drafts a guideline to reduce animal testing for antibodies", "why": "A three-month study could support some filings instead of a six-month one.", "source": "Flcube", "url": "https://flcube.com/nmpa-cde-issues-draft-guideline-to-reduce-or-replace-animal-testing-for-monoclonal-antibodies-opening-public-comment/"},
-    {"date": "2026-05-29", "cat": "Regulation", "title": "FDA drafts guidance cutting animal studies for cancer biologics and drug conjugates", "why": "Some programs could rely on rodents alone. Still a draft.", "source": "FDA", "url": "https://fda.gov/news-events/press-announcements/fda-issues-draft-guidance-cut-unnecessary-animal-testing-cancer-drugs"}
-  ]
+ "updated": "2026-12-28",
+ "items": [
+  {
+   "date": "2026-12-28",
+   "cat": "Funding",
+   "title": "Shenzhen-based Atomflow, which builds AI tools for chemistry R&D, raises more than ¥10 million in a round led by Danlu Capital",
+   "why": "Small round with no stage disclosed; its 99.5% structure-recognition accuracy is the company's own figure on public test sets.",
+   "source": "PEdaily",
+   "url": "https://news.pedaily.cn/202612/573754.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "Deals",
+   "title": "HitGen and Pfizer sign a discovery and license deal spanning DEL, TPD and HAILO platforms, with potential payments above $250 million per program",
+   "why": "Upfront and royalties are undisclosed, so the headline is potential milestones; only the HAILO piece is described as combining AI with DEL and automation.",
+   "source": "flcube",
+   "url": "https://flcube.com/hitgen-and-pfizer-sign-research-collaboration-and-license-agreement-del-tpd-and-hailo-platforms-co-discover-preclinical-candidates-at-over-usd-250-million-per-program/"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "AI labs",
+   "title": "Insilico Medicine's co-CEO says the company is fully discontinuing Claude, describing Anthropic as now a competitor",
+   "why": "Reported in Chinese media; he also said Insilico could not properly benchmark Claude on drug-discovery tasks. No English quote found.",
+   "source": "Lanjing News via Sina",
+   "url": "https://cj.sina.com.cn/articles/view/5617041192/14ecd3f2802001s7q0"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "Clinical",
+   "title": "Enveda dosed the first Phase 1 participants with ENV-096, an oral small molecule for alcohol-associated liver disease, after FDA IND clearance",
+   "why": "First dosing was Dec 1; the report gives no trial size and no clearance date.",
+   "source": "BioPharma APAC",
+   "url": "https://biopharmaapac.com/news/55/8841/enveda-secures-fda-ind-clearance-for-ai-discovered-liver-disease-therapy-initiates-phase-1-trial.html"
+  },
+  {
+   "date": "2026-12-22",
+   "cat": "Models",
+   "title": "Insilico Medicine launches an automated AI cyclic-peptide platform pairing its Peptide42 and LifeStar3 systems, and says it nominated 13 preclinical candidates in 2026",
+   "why": "All figures are the company's own, including its $7.9 billion tally for the year's five largest cyclic-peptide deals.",
+   "source": "EurekAlert (Insilico release)",
+   "url": "https://www.eurekalert.org/news-releases/1157040"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "Lab supply",
+   "title": "Haoyuan Chemexpress shares hit the 20% daily limit after its MCE unit appeared as a reagent supplier in the materials list of Anthropic's conjectures paper",
+   "why": "The company said the order was no different from any other customer's. Protein suppliers Sino Biological and ACROBiosystems also hit the limit that day.",
+   "source": "Cailian Press via Sina",
+   "url": "https://cj.sina.com.cn/articles/view/2868676035/aafc85c3020020omf"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "Lab supply",
+   "title": "GenScript reportedly plans to raise production capacity tenfold in 2027 as AI-driven orders outstrip supply",
+   "why": "A report from an industry outlet, not a company announcement.",
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/business/china-business/article/3378846/genscript-shares-surge-13-hong-kong-ai-drug-discovery-fuels-reports-expansion"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "AI labs",
+   "title": "Anthropic publishes a catalog of several hundred Claude-generated biology conjectures; four have preliminary lab support",
+   "why": "Most leads are untested. The often-quoted count of 270 comes from media, not Anthropic.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "AI drugs",
+   "title": "An audit counts 107 AI-derived molecules in human trials; about 79% are small molecules",
+   "why": "Most AI drugs so far are not the antibodies that lean hardest on monkey testing.",
+   "source": "AI Chemistry (MDPI)",
+   "url": "https://www.mdpi.com/3042-6723/1/4/23"
+  },
+  {
+   "date": "2026-12-04",
+   "cat": "Lab capacity",
+   "title": "China lab-monkey quotes sit mostly between ¥220,000 and ¥260,000 per animal",
+   "why": "Asking prices, not deals. The last government award we found was ¥188,000 in August.",
+   "source": "21st Century Business Herald",
+   "url": "https://m.21jingji.com/article/20261204/herald/5016ca090ae31ae7756af427f17f27e0.html"
+  },
+  {
+   "date": "2026-11-30",
+   "cat": "Pipeline",
+   "title": "China ran 22.5% of industry-sponsored clinical trials in 2025, up from 8.3% in 2018",
+   "why": "More trials starting in China means more preclinical safety work there.",
+   "source": "EFPIA pipeline review",
+   "url": "https://www.efpia.eu/news-events/the-efpia-view/statements-press-releases/pipeline-review-2026/"
+  },
+  {
+   "date": "2026-11-29",
+   "cat": "Deals",
+   "title": "China-origin assets were about half of big-pharma licensing deals with $50M+ upfront in the first nine months of 2026",
+   "why": "J.P. Morgan's count of DealForma data, as relayed by an industry blog.",
+   "source": "Bioinfometrics",
+   "url": "https://blog.bioinfometrics.com/china-origin-licensing-share-big-pharma-upfronts"
+  },
+  {
+   "date": "2026-11-28",
+   "cat": "Lab capacity",
+   "title": "A Chinese breeder is building and planning new monkey bases for roughly 11,000–13,000 animals",
+   "why": "New breeding capacity takes years to turn into study-age animals.",
+   "source": "Yicai via Sina",
+   "url": "https://news.sina.com.cn/o/2026-11-28/doc-inkahkvi2661836.shtml"
+  },
+  {
+   "date": "2026-11-04",
+   "cat": "Lab capacity",
+   "title": "Charles River's discovery and safety bookings rose 32% in Q3; its own farms cover about 80% of the monkeys it uses",
+   "why": "Strong demand for monkey studies of biologics, against a weak quarter a year earlier.",
+   "source": "Charles River Q3 call",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/11/04/charles-river-crl-q3-2026-earnings-call-transcript/"
+  },
+  {
+   "date": "2026-10-29",
+   "cat": "Lab capacity",
+   "title": "JOINN: a gain on biological assets, mainly monkeys, equalled about 93% of nine-month profit",
+   "why": "Lab services and other operations contributed about RMB 14.6 million.",
+   "source": "JOINN Q3 2026 report",
+   "url": "https://stockmc.xueqiu.com/202610/603127_20261029_9G5U.pdf"
+  },
+  {
+   "date": "2026-10",
+   "cat": "Supply",
+   "title": "Regulators say Cambodia has still not cleaned up its monkey export trade",
+   "why": "Cambodia is a key source of research monkeys for the US and, now, China.",
+   "source": "Mongabay",
+   "url": "https://news.mongabay.com/2026/10/cambodia-was-told-to-clean-up-its-monkey-trade-regulators-say-it-still-hasnt/"
+  },
+  {
+   "date": "2026-09-22",
+   "cat": "Regulation",
+   "title": "FDA rule swaps \"animal\" for \"nonclinical\" in drug regulations, effective Feb 4, 2027 unless it draws significant objections",
+   "why": "Wording only. It adds no new testing requirement.",
+   "source": "Federal Register",
+   "url": "https://www.federalregister.gov/documents/2026/09/22/2026-19350/nonclinical-testing-terminology"
+  },
+  {
+   "date": "2026-08-31",
+   "cat": "Regulation",
+   "title": "China's drug regulator drafts a guideline to reduce animal testing for antibodies",
+   "why": "A three-month study could support some filings instead of a six-month one.",
+   "source": "Flcube",
+   "url": "https://flcube.com/nmpa-cde-issues-draft-guideline-to-reduce-or-replace-animal-testing-for-monoclonal-antibodies-opening-public-comment/"
+  },
+  {
+   "date": "2026-05-29",
+   "cat": "Regulation",
+   "title": "FDA drafts guidance cutting animal studies for cancer biologics and drug conjugates",
+   "why": "Some programs could rely on rodents alone. Still a draft.",
+   "source": "FDA",
+   "url": "https://fda.gov/news-events/press-announcements/fda-issues-draft-guidance-cut-unnecessary-animal-testing-cancer-drugs"
+  }
+ ]
 }

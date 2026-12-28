@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scorecard | BioRead</title>
+<meta name="claude:search" content="BioRead's scorecard of 30 private AI biology and AI drug companies, each scored on the same five public criteria: indispensable, hard to replace, policy support, paying customers and price clarity. Readers filter by segment, sort the table and open a card per company with business model, valuation math, risks and funding history. Dark research-publication style, bilingual Chinese and English, with a free versus Pro preview.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#17120F;--card:#211915;--dk:#0F0B09;--ink:#EFE7DB;--ink2:#CFC4B5;--mu:#9A8F82;--gold:#B99A6B;--gold2:#D9C19A;--cu:#D1784E;--hair:rgba(239,231,219,.12);--hair2:rgba(239,231,219,.22)}
+:root[data-theme=light]{color-scheme:light;--bg:#F6F1E9;--card:#FFFFFF;--dk:#EDE5D8;--ink:#1F1813;--ink2:#4A3F35;--mu:#6E6255;--gold:#8A6A3A;--gold2:#6E5226;--cu:#A9532C;--hair:rgba(31,24,19,.12);--hair2:rgba(31,24,19,.24)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:var(--gold2)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.num{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:500;font-variant-numeric:tabular-nums}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--hair)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600}
+.brand b{color:var(--gold);font-weight:600}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;margin-inline-start:auto}
+nav a{color:var(--ink2);text-decoration:none}nav a[aria-current]{color:var(--ink);border-bottom:1px solid var(--gold)}
+.seg2{display:flex;border:1px solid var(--hair2);border-radius:999px;overflow:hidden}
+.seg2 button{background:none;border:0;padding:8px 14px;min-height:40px;font-size:13px;color:var(--ink2)}
+.seg2 button[aria-pressed=true]{background:var(--gold);color:#17120F}
+</style>
+<header><div class="wrap">
+ <a class="brand" href="index.html" aria-label="BioRead home">
+  <svg width="28" height="36" viewBox="90 60 220 280" aria-hidden="true"><path d="M 112 80 C 198 146, 198 254, 112 320" fill="none" stroke="#EFE7DB" stroke-width="22" stroke-linecap="round"/><path d="M 288 80 C 202 146, 202 254, 288 320" fill="none" stroke="#B99A6B" stroke-width="22" stroke-linecap="round"/><circle cx="200" cy="200" r="10" fill="#D9C19A"/></svg>
+  <span>Bio<b>Read</b></span></a>
+ <nav aria-label="Site">
+  <a href="news.html" data-t="navNews"></a>
+  <a href="private.html" data-t="navPriv"></a>
+  <a href="scorecard.html" aria-current="page" data-t="navScore"></a>
+  <a href="pricing.html" data-t="navPrice"></a>
+ </nav>
+ <div class="seg2" role="group" aria-label="Language">
+  <button id="len" aria-pressed="true">EN</button><button id="lzh" aria-pressed="false">中文</button>
+ </div>
+</div></header>
+
+<style>
+.hero{padding:48px 0 28px;border-bottom:1px solid var(--hair)}
+.hero .kick{color:var(--gold2);font-size:14px;margin-bottom:12px}
+.hero h1{font-size:clamp(34px,5vw,52px);max-width:18ch}
+.hero p{color:var(--ink2);max-width:68ch;margin:16px 0 0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:var(--hair);margin-top:28px;border:1px solid var(--hair)}
+.figs div{background:var(--bg);padding:16px}
+.figs b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:38px;line-height:1;color:var(--gold2)}
+.figs span{font-size:13px;color:var(--mu)}
+</style>
+<section class="hero"><div class="wrap">
+ <div class="kick" data-t="kick"></div>
+ <h1 data-t="h1"></h1>
+ <p data-t="lede"></p>
+ <div class="figs" id="figs"></div>
+</div></section>
+
+<style>
+.method{padding:36px 0;border-bottom:1px solid var(--hair)}
+.method h2{font-size:32px;margin-bottom:6px}
+.method .sub{color:var(--ink2);margin:0 0 20px;max-width:70ch}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.map div{background:var(--card);border:1px solid var(--hair);padding:16px}
+.map h3{font-size:22px;color:var(--gold2)}
+.map p{margin:6px 0 0;font-size:14px;color:var(--ink2)}
+.crit{width:100%;border-collapse:collapse;margin-top:24px;font-size:15px}
+.crit th,.crit td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--hair);vertical-align:top}
+.crit th{color:var(--mu);font-weight:500;font-size:13px}
+.crit td:first-child{white-space:nowrap;color:var(--ink)}
+.crit td{color:var(--ink2)}
+</style>
+<section class="method"><div class="wrap">
+ <h2 data-t="mH"></h2>
+ <p class="sub" data-t="mSub"></p>
+ <div class="map" id="map"></div>
+ <div class="scroll"><table class="crit stack" id="crit"></table></div>
+</div></section>
+
+<style>
+.board{padding:32px 0 48px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:none;border:1px solid var(--hair2);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;color:var(--ink2)}
+.chips button[aria-pressed=true]{border-color:var(--gold);color:var(--ink);background:rgba(185,154,107,.14)}
+.view{margin-inline-start:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mu)}
+table.tb{width:100%;border-collapse:collapse;font-size:14px}
+.tb th{position:sticky;top:0;background:var(--bg);text-align:start;font-weight:500;font-size:12.5px;color:var(--mu);padding:10px 8px;border-bottom:1px solid var(--hair2);white-space:nowrap}
+.tb th button{background:none;border:0;padding:0;color:inherit;font-size:inherit}
+.tb td{padding:12px 8px;border-bottom:1px solid var(--hair);vertical-align:top}
+.tb tr.row{cursor:pointer}.tb tr.row:hover td{background:rgba(185,154,107,.06)}
+.tb .name b{display:block;font-size:15px;color:var(--ink)}
+.tb .name span{font-size:12.5px;color:var(--mu)}
+.tb .what{color:var(--ink2);max-width:34ch}
+.pill{display:inline-block;min-width:2.6em;text-align:center;padding:2px 8px;border-radius:4px;font-size:12.5px;border:1px solid var(--hair2);color:var(--ink2)}
+.pill.S{background:var(--gold2);border-color:var(--gold2);color:#17120F;font-weight:600}
+.pill.M{border-color:var(--gold);color:var(--gold2)}
+.pill.W{color:var(--mu)}
+.pill.N{border-style:dashed;color:var(--mu)}
+.lock{display:inline-flex;align-items:center;gap:6px;color:var(--mu);font-size:12.5px}
+.open{white-space:nowrap;background:none;border:1px solid var(--hair2);border-radius:4px;padding:6px 10px;min-height:36px;font-size:13px;color:var(--gold2)}
+.note{font-size:13px;color:var(--mu);margin-top:12px}
+</style>
+<section class="board"><div class="wrap">
+ <div class="bar">
+  <div class="chips" id="chips" role="group" aria-label="Segment"></div>
+  <p class="view" data-t="sample"></p>
+ </div>
+ <div class="scroll"><table class="tb" id="tb"></table></div>
+ <p class="note" data-t="tNote"></p>
+</div></section>
+
+<style>
+.tiers{padding:36px 0;border-top:1px solid var(--hair);background:var(--dk)}
+.tiers h2{font-size:32px;margin-bottom:18px}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.tg div{border:1px solid var(--hair2);padding:18px;background:var(--bg)}
+.tg h3{font-size:24px}.tg .p{color:var(--gold2);margin:6px 0 10px}
+.tg ul{margin:0;padding-inline-start:18px;color:var(--ink2);font-size:14px}
+footer{padding:28px 0 48px;color:var(--mu);font-size:13px}
+</style>
+<section class="tiers"><div class="wrap">
+ <h2 data-t="tierH"></h2>
+ <div class="tg" id="tg"></div>
+</div></section>
+<footer><div class="wrap"><p data-t="disc"></p></div></footer>
+
+<style>
+dialog{width:min(860px,calc(100vw - 24px));max-height:calc(100vh - 32px);border:1px solid var(--hair2);background:var(--card);color:var(--ink);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+.dh{position:sticky;top:0;background:var(--card);display:flex;gap:12px;align-items:flex-start;padding:20px 22px 14px;border-bottom:1px solid var(--hair)}
+.dh h2{font-size:34px}.dh .tag{color:var(--gold2);font-size:14px;margin-top:4px}
+.dh button{margin-inline-start:auto;background:none;border:1px solid var(--hair2);border-radius:4px;min-width:44px;min-height:44px;font-size:20px}
+.db{padding:16px 22px 24px}
+.db .sc{display:flex;flex-wrap:wrap;gap:8px 14px;margin-bottom:12px;font-size:13px;color:var(--ink2)}
+.db dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px 16px;margin:0}
+.db dt{color:var(--gold2);font-size:14px}
+.db dd{margin:0;color:var(--ink2)}
+.db h3{font-size:22px;margin:22px 0 8px}
+.db table{width:100%;border-collapse:collapse;font-size:13.5px}
+.db table th,.db table td{text-align:start;padding:7px 6px;border-bottom:1px solid var(--hair);vertical-align:top}
+.db table th{color:var(--mu);font-weight:500}
+.src{font-size:12.5px;color:var(--mu);margin-top:14px}
+.src a{word-break:break-all}
+.gate{border:1px dashed var(--gold);padding:16px;color:var(--ink2);margin-top:8px}
+@media(max-width:600px){.db dl{grid-template-columns:minmax(0,1fr)}.db dt{margin-top:6px}}
+</style>
+<dialog id="dlg" aria-labelledby="dname"><div class="dh"><div><h2 id="dname"></h2><div class="tag" id="dtag"></div></div><button id="dclose" aria-label="Close">×</button></div><div class="db" id="dbody"></div></dialog>
+
+<script>
+const DATA = [{"id": "isomorphic", "name": "Isomorphic Labs", "seg": "model", "val": {"usd": 50000000000.0, "note_zh": "C 轮，2026 年 11 月，媒体报道", "note_en": "Series C, November 2026, reported by media"}, "raised": 7700000000.0, "scores": {"need": "NA", "hard": "S", "policy": "NA", "paying": "M", "price": "M"}, "rounds": [{"date": "2025-03", "round_zh": "首轮 6 亿美元", "val": "—", "who_zh": "Thrive 领投；Alphabet、GV", "round_en": "First round, $600M", "who_en": "Thrive led; Alphabet, GV"}, {"date": "2026-05", "round_zh": "B 轮 21 亿美元", "val": "—", "who_zh": "Thrive 领投；CapitalG、MGX、淡马锡、英国主权 AI 基金新进", "round_en": "Series B, $2.1B", "who_en": "Thrive led; CapitalG, MGX, Temasek and the UK Sovereign AI Fund joined as new investors"}, {"date": "2026-11", "round_zh": "C 轮 50 亿美元", "val": "~$50B (media)", "who_zh": "Greenoaks、红杉领投；a16z 新进，老股东都跟", "round_en": "Series C, $5B", "who_en": "Greenoaks and Sequoia led; a16z joined as a new investor; existing investors all participated"}], "sources": [{"label": "Isomorphic: Series C announcement", "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round"}, {"label": "FourWeekMBA: partnership terms", "url": "https://fourweekmba.com/ai-isomorphics-pharma-deals-82-5m-upfront-2-9b-milestones/"}, {"label": "Merck: collaboration with Isomorphic", "url": "https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboratio"}, {"label": "The Frontier Wire: Series C and delay of human trials", "url": "https://thefrontierwire.com/articles/isomorphic-labs-5-billion-series-c/"}], "what_zh": "谷歌 DeepMind 分拆的 AI 制药公司，替大药企设计药，也自研药", "what_long_zh": "从谷歌 DeepMind 分拆，创始人 Demis Hassabis 因 AlphaFold 获诺贝尔奖。为礼来、诺华、强生、默沙东设计药物，同时自研癌症和免疫药物。", "model_zh": "还没有产品收入，只有药企合作款：签约付首付，药每推进一步再付里程碑款。公开的首付一共 8,250 万美元（礼来 4,500 万、诺华 3,750 万），里程碑最高约 29 亿美元。英国公司 2025 年账上合作收入 5,520 万英镑，亏损 1.594 亿英镑。", "logic_zh": "模型环节会向第一名集中。它有谷歌的算力、三轮共 77 亿美元的钱和这一行最强的团队，后来者很难在算力、数据和人才上同时追上。", "valuation_zh": "约 500 亿美元是公开首付款的约 600 倍（强生、默沙东的首付没公布，没算进去），买的是 2030 年代自研药上市的未来。要从这个价涨三倍，得值 1,500 亿美元，相当于做成好几个大药。", "risk_zh": "还没有药进入人体，也没公布药名。Hassabis 定过的首次人体用药时间，2025 年底和 2026 年底两次都没兑现。", "wrong_zh": "到 2027 年底仍没有药进人体，或有大药企停掉合作。", "exit_zh": "上市。谷歌母公司控股，被别家收购的可能性小。", "what_en": "AI drug company spun out of Google DeepMind. Designs drugs for big pharma and also develops its own", "what_long_en": "Spun out of Google DeepMind. Founder Demis Hassabis won the Nobel Prize for AlphaFold. Designs drugs for Eli Lilly, Novartis, Johnson & Johnson and Merck, while developing its own cancer and immunology drugs.", "model_en": "No product revenue yet, only pharma partnership money: an upfront payment at signing, then milestone payments each time a drug advances. Disclosed upfronts total $82.5M (Lilly $45M, Novartis $37.5M). Milestones run up to about $2.9B. The UK company booked £55.2M in collaboration revenue in 2025 and lost £159.4M.", "logic_en": "The model layer will concentrate around the leader. It has Google's compute, $7.7B raised over three rounds and the strongest team in the field. Latecomers will struggle to catch up on compute, data and talent at the same time.", "valuation_en": "About $50B is roughly 600x the disclosed upfront payments (Johnson & Johnson and Merck upfronts were not disclosed and are not included). The price buys a future where in-house drugs reach the market in the 2030s. To triple from here it would need to be worth $150B, which means delivering several blockbuster drugs.", "risk_en": "No drug is in humans yet, and no drug names have been disclosed. Hassabis set timelines for first human dosing and missed both: end of 2025 and end of 2026.", "wrong_en": "Still no drug in humans by the end of 2027, or a big pharma partner drops its collaboration.", "exit_en": "IPO. Google's parent company holds control, so an acquisition by someone else is unlikely."}, {"id": "chai", "name": "Chai Discovery", "seg": "model", "val": {"usd": 3800000000.0, "note_zh": "C 轮，2026 年 7 月", "note_en": "Series C, July 2026"}, "raised": 630000000.0, "what_zh": "卖设计抗体的 AI 模型，没有自己的药", "what_en": "Sells AI models that design antibodies. Has no drugs of its own"}, {"id": "xaira", "name": "Xaira Therapeutics", "seg": "model", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 1000000000.0, "what_zh": "一次拿到 10 亿美元启动的 AI 新药公司，自建模型、自研药", "what_en": "AI drug company launched with $1B in one go. Builds its own models and develops its own drugs"}, {"id": "lila", "name": "Lila Sciences", "seg": "model", "val": {"usd": 1300000000.0, "note_zh": "2025 年 10 月成交价以上；2026 年在谈更高估值", "note_en": "At or above the closing price of October 2025; in talks for a higher valuation in 2026"}, "raised": 550000000.0, "what_zh": "AI 模型加全自动实验室，自己做实验、自己出数据", "what_en": "AI models plus fully automated labs that run their own experiments and generate their own data"}, {"id": "genesis", "name": "Genesis Molecular AI", "seg": "model", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 320000000.0, "what_zh": "用物理模拟加 AI 设计小分子药，靠药企合作收钱", "what_en": "Designs small-molecule drugs with physics simulation plus AI and earns money from pharma partnerships"}, {"id": "boltz", "name": "Boltz", "seg": "model", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 138000000.0, "what_zh": "MIT 团队出来的开源结构模型，好用的版本按用量收费", "what_en": "Open-source structure models from an MIT team. The easy-to-use version is billed by usage"}, {"id": "inceptive", "name": "Inceptive", "seg": "model", "val": {"usd": 300000000.0, "note_zh": "2023 年 9 月，3 亿美元以上（旧）", "note_en": "September 2023, more than $300M (stale)"}, "raised": 120000000.0, "what_zh": "用 AI 设计 RNA 药物分子，授权给药企", "what_en": "Designs RNA drug molecules with AI and licenses them to pharma"}, {"id": "enveda", "name": "Enveda", "seg": "model", "val": {"usd": 2000000000.0, "note_zh": "E 轮，2026 年 9 月，媒体报道", "note_en": "Series E, September 2026, reported by media"}, "raised": 845000000.0, "what_zh": "用 AI 从植物等天然分子里找药，已有四个药在人身上试", "what_en": "Uses AI to find drugs among natural molecules from plants and other sources. Already has four drugs in human trials"}, {"id": "earendil", "name": "Earendil Labs", "seg": "model", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 787000000.0, "what_zh": "用机器学习设计抗体和双抗药，已两次卖药给赛诺菲", "what_en": "Designs antibody and bispecific drugs with machine learning. Has sold drugs to Sanofi twice"}, {"id": "insitro", "name": "insitro", "seg": "data", "val": {"usd": 2570000000.0, "note_zh": "C 轮，2021 年 3 月（旧）", "note_en": "Series C, March 2021 (stale)"}, "raised": 750000000.0, "what_zh": "自己培养人体细胞做疾病模型，用这些数据找靶点", "what_en": "Grows its own human cells to build disease models and uses that data to find targets"}, {"id": "basecamp", "name": "Basecamp Research", "seg": "data", "val": {"usd": 800000000.0, "note_zh": "C 轮，2026 年 9 月，路透报道", "note_en": "Series C, September 2026, reported by Reuters"}, "raised": 225000000.0, "scores": {"need": "M", "hard": "S", "policy": "M", "paying": "M", "price": "S"}, "rounds": [{"date": "2024-10", "round_zh": "B 轮 6,000 万美元", "val": "—", "who_zh": "Singular 领投", "round_en": "Series B, $60M", "who_en": "Singular led"}, {"date": "2026-09", "round_zh": "C 轮 1.4 亿美元", "val": "$800M", "who_zh": "S32 领投；英伟达、Anthology 基金等新进", "round_en": "Series C, $140M", "who_en": "S32 led; Nvidia, the Anthology fund and others joined as new investors"}], "sources": [{"label": "Reuters (republished by Yahoo): Series C", "url": "https://finance.yahoo.com/healthcare/articles/ai-based-drug-developer-basecamp-130245541.h"}, {"label": "pharmaphorum: trillion-gene atlas", "url": "https://pharmaphorum.com/news/basecamp-lifts-veil-trillion-gene-atlas-genomics-push"}], "what_zh": "在 30 多个国家野外采样，建自有基因数据库训练 AI", "what_long_zh": "伦敦公司，两位牛津毕业生创办。在 30 多个国家采集野外样本，建自有基因数据库，训练自己的 EDEN 模型，用来设计基因和细胞疗法。", "model_zh": "自研疗法加企业合作：宝洁（洗衣酶）、Colorifix（染料）、博德研究所刘如谦团队（基因药物）。收入没公布，商业化还早。", "logic_zh": "数据只有它有。公开的基因数据库重复多、种类少，公司与各国签协议采样，后来者要重走一遍。英伟达、和 Anthropic 合办 Anthology 基金的 Menlo 都投了。", "valuation_zh": "C 轮投后 8 亿美元（路透），约是累计融资 2.25 亿美元的 3.6 倍，目前主要靠数据撑，不是收入。", "risk_zh": "还没有药进人体；数据多不等于药有效。", "wrong_zh": "两年内药企合作仍拿不出公开的付款数字。", "exit_zh": "被大药企或 AI 公司收购，或上市。", "what_en": "Collects field samples in more than 30 countries and builds its own genetic database to train AI", "what_long_en": "London company founded by two Oxford graduates. Collects field samples in more than 30 countries, builds its own genetic database and trains its own EDEN model to design gene and cell therapies.", "model_en": "In-house therapies plus corporate partnerships: Procter & Gamble (laundry enzymes), Colorifix (dyes) and David Liu's team at the Broad Institute (gene medicines). Revenue not disclosed, and commercialization is still early.", "logic_en": "Only it has this data. Public genetic databases have lots of duplicates and limited diversity. The company signs agreements with each country to sample, so latecomers would have to repeat the whole process. Nvidia and Menlo, which runs the Anthology fund with Anthropic, have both invested.", "valuation_en": "Series C post-money of $800M (Reuters), about 3.6x the $225M raised in total. Currently supported mainly by data, not revenue.", "risk_en": "No drug is in humans yet. A lot of data does not mean the drugs will work.", "wrong_en": "Pharma partnerships still show no disclosed payment figures within two years.", "exit_en": "Acquisition by a big pharma or AI company, or IPO."}, {"id": "truveta", "name": "Truveta", "seg": "data", "val": {"usd": 1000000000.0, "note_zh": "2025 年 1 月，10 亿美元以上", "note_en": "January 2025, more than $1B"}, "raised": 515000000.0, "what_zh": "汇集美国医院集团的去身份病历，卖给药企做研究", "what_en": "Pools de-identified medical records from US health systems and sells them to pharma for research"}, {"id": "owkin", "name": "Owkin", "seg": "data", "val": {"usd": 1000000000.0, "note_zh": "2021 年 11 月，10 亿美元以上（旧）", "note_en": "November 2021, more than $1B (stale)"}, "raised": 304000000.0, "what_zh": "法国 AI 公司，卖“AI 科学家”软件和医院多模态病人数据", "what_en": "French AI company that sells \"AI scientist\" software and multimodal patient data from hospitals"}, {"id": "komodo", "name": "Komodo Health", "seg": "data", "val": {"usd": 3300000000.0, "note_zh": "E 轮，2021 年 3 月（旧）", "note_en": "Series E, March 2021 (stale)"}, "raised": 514000000.0, "what_zh": "追踪 3.3 亿多美国病人就医轨迹的数据和分析平台", "what_en": "Data and analytics platform that tracks the care journeys of more than 330 million US patients"}, {"id": "terray", "name": "Terray Therapeutics", "seg": "data", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 350000000.0, "what_zh": "在芯片上一次测大量分子，用自产数据训练模型设计小分子药", "what_en": "Measures huge numbers of molecules at once on a chip and uses its own data to train models that design small-molecule drugs"}, {"id": "datavant", "name": "Datavant", "seg": "data", "val": {"usd": null, "note_zh": "未公布可靠的最新估值", "note_en": "No reliable recent valuation disclosed"}, "raised": 81000000.0, "what_zh": "把散在各处的病历数据安全地连起来，供药企做真实世界研究", "what_en": "Securely links scattered medical record data so pharma can run real-world research"}, {"id": "formation", "name": "Formation Bio", "seg": "trials", "val": {"usd": 1700000000.0, "note_zh": "D 轮，2024 年 6 月，媒体报道", "note_en": "Series D, June 2024, reported by media"}, "raised": 600000000.0, "what_zh": "买下别家停掉的药，自己把临床试验做完再卖", "what_en": "Buys drugs other companies stopped, finishes the clinical trials itself and then sells them"}, {"id": "iterative", "name": "Iterative Health", "seg": "trials", "val": {"usd": 1300000000.0, "note_zh": "C 轮，2026 年 4 月，第三方数据", "note_en": "Series C, April 2026, third-party data"}, "raised": 262000000.0, "what_zh": "经营 100 多个临床试验中心，用 AI 从就诊病人里找合适的人", "what_en": "Runs more than 100 clinical trial sites and uses AI to find suitable people among patients coming in for care"}, {"id": "paradigm", "name": "Paradigm Health", "seg": "trials", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 281000000.0, "scores": {"need": "S", "hard": "M", "policy": "M", "paying": "S", "price": "W"}, "rounds": [{"date": "2023-01", "round_zh": "A 轮 2.03 亿美元", "val": "—", "who_zh": "ARCH、General Catalyst 领投", "round_en": "Series A, $203M", "who_en": "ARCH and General Catalyst led"}, {"date": "2025-12", "round_zh": "B 轮 7,800 万美元", "val": "—", "who_zh": "ARCH 领投；DFJ Growth 新进", "round_en": "Series B, $78M", "who_en": "ARCH led; DFJ Growth joined as a new investor"}], "sources": [{"label": "PR Newswire: Series B", "url": "https://www.prnewswire.com/news-releases/paradigm-health-raises-78-million-series-b-to-make-clinical-trials-part-of-routine-care-across-the-us-and-globally-302632924.html"}, {"label": "Clinical Leader: collaboration with FDA", "url": "https://www.clinicalleader.com/doc/paradigm-health-announces-collaboration-with-the-fda-to-transform-reg"}], "what_zh": "把临床试验放进社区诊所的日常看诊，主攻肿瘤", "what_long_zh": "哥伦布市公司，2023 年成立，把试验数据收集和病人匹配放进社区诊所和医院。2025 年 12 月收购罗氏旗下 Flatiron 的临床研究业务，自称美国最大的肿瘤研究网络。", "model_zh": "诊所不付钱，药企付费用它的网络找病人、收数据、跑试验。公司说服务全球前 20 大药企里的 15 家；2026 年和 FDA、安进、阿斯利康做实时审阅试验数据的合作。", "logic_zh": "肿瘤药是新药里最多的一类，病人分散在社区诊所，覆盖 45 个州、166 家机构的网络越大越难复制。", "valuation_zh": "没有公布估值，两轮合计 2.81 亿美元。", "risk_zh": "医院合作推进慢；收购的业务要整合；能不能真正提高入组速度还缺数据。", "wrong_zh": "收购 Flatiron 业务后入组速度没有明显提高。", "exit_zh": "被大药企或临床试验服务公司收购，或上市；罗氏通过 Flatiron 保持长期合作。", "what_en": "Puts clinical trials into routine care at community clinics, focused on oncology", "what_long_en": "Columbus company founded in 2023. Builds trial data collection and patient matching into community clinics and hospitals. In December 2025 it acquired the clinical research business of Flatiron, a Roche company, and calls itself the largest oncology research network in the US.", "model_en": "Clinics pay nothing. Pharma pays to use its network to find patients, collect data and run trials. The company says it serves 15 of the top 20 pharma companies. In 2026 it worked with the FDA, Amgen and AstraZeneca on real-time review of trial data.", "logic_en": "Oncology is the largest category of new drugs, and patients are spread across community clinics. A network covering 45 states and 166 institutions gets harder to copy as it grows.", "valuation_en": "No valuation disclosed. Two rounds total $281M.", "risk_en": "Hospital partnerships move slowly, the acquired business has to be integrated, and data on whether it can really speed up enrollment is still lacking.", "wrong_en": "Enrollment speed does not clearly improve after the Flatiron business acquisition.", "exit_en": "Acquisition by a big pharma or clinical trial services company, or IPO. Roche keeps a long-term partnership through Flatiron."}, {"id": "unlearn", "name": "Unlearn", "seg": "trials", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 112000000.0, "what_zh": "给每个试验病人做“数字孪生”，让对照组可以少招人", "what_en": "Builds a \"digital twin\" for each trial patient so the control group can enroll fewer people"}, {"id": "h1", "name": "H1", "seg": "trials", "val": {"usd": 773000000.0, "note_zh": "2022 年 6 月，第三方（旧）", "note_en": "June 2022, third-party (stale)"}, "raised": 244000000.0, "what_zh": "覆盖 1,000 多万医生的数据平台，药企用来找医生和试验研究者", "what_en": "Data platform covering more than 10 million doctors that pharma uses to find physicians and trial investigators"}, {"id": "elligo", "name": "Elligo Health Research", "seg": "trials", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 253000000.0, "what_zh": "帮社区医生和医院给自己的病人开展临床试验", "what_en": "Helps community doctors and hospitals run clinical trials with their own patients"}, {"id": "northstar", "name": "NorthStar Medical Radioisotopes", "seg": "inputs", "val": {"usd": null, "note_zh": "没有股权估值", "note_en": "No equity valuation"}, "raised": 285000000.0, "scores": {"need": "S", "hard": "M", "policy": "M", "paying": "S", "price": "W"}, "rounds": [{"date": "2019-04", "round_zh": "1 亿美元（有抵押融资）", "val": "—", "who_zh": "Oberland Capital", "round_en": "$100M (secured financing)", "who_en": "Oberland Capital"}, {"date": "2026-09", "round_zh": "借款额度最多 1.85 亿美元，先到 1 亿", "val": "—", "who_zh": "Hercules Capital", "round_en": "Loan facility of up to $185M, $100M drawn first", "who_en": "Hercules Capital"}], "sources": [{"label": "NorthStar: news page", "url": "https://www.northstarnm.com/company/news/"}, {"label": "NorthStar: growth financing", "url": "https://www.northstarnm.com/northstar-secures-growth-financing/"}, {"label": "Beloit Daily News: exit from molybdenum-99", "url": "https://www.beloitdailynews.com/news/local-news/northstar-to-suspend-production-of-mo-99-r"}], "what_zh": "生产锕-225，新一代放射性抗癌药离不开的原料", "what_long_zh": "威斯康星州公司，生产锕-225 和铜-67。这类放射性原料由药物带到癌细胞附近，在极短距离内杀死癌细胞。公司只供原料和代工，不自研药，和客户没有竞争。", "model_zh": "卖原料加替药企代工，现在就有收入，公司说有 30 多家客户；2026 年又签了几份供应和代工协议。第三方估计年收入约 6,400 万美元，公司没确认。", "logic_zh": "没有这种原料，新一代放射性抗癌药就做不出来。锕-225 约十天衰减一半，不能囤货，只能持续采购；BMS 旗下 RayzeBio 2024 年因缺货暂停过三期试验。FDA 4 月接收了它的原料档案，客户写进申报材料后，换供应商很麻烦。", "valuation_zh": "查不到股权估值，参照物只有借款：1.85 亿美元的额度，约是第三方估计年收入的三倍，负债不轻。", "risk_zh": "供应紧张可能只持续两三年：Niowave 新厂 2028 年、TerraPower 的 4.5 亿美元工厂 2029 年投产。2023 年已放弃钼-99 业务。贷款方清偿顺序在股东之前。", "wrong_zh": "对手的厂投产后锕-225 不缺了，NorthStar 又没签下长期合同。", "exit_zh": "被大药企或放射性药物公司收购，或上市。", "what_en": "Produces actinium-225, a raw material that next-generation radioactive cancer drugs cannot do without", "what_long_en": "Wisconsin company that produces actinium-225 and copper-67. Drugs carry these radioactive materials close to cancer cells, where they kill the cells over a very short distance. The company only supplies material and does contract manufacturing. It develops no drugs, so it does not compete with customers.", "model_en": "Sells material and does contract manufacturing for pharma, so it has revenue now. The company says it has more than 30 customers, and it signed several more supply and manufacturing agreements in 2026. A third party estimates annual revenue at about $64M, not confirmed by the company.", "logic_en": "Without this material, next-generation radioactive cancer drugs cannot be made. Actinium-225 loses half its activity in about ten days, so it cannot be stockpiled and has to be bought continuously. RayzeBio, a BMS company, paused a Phase 3 trial in 2024 because of a shortage. The FDA accepted its material master file in April, and once customers cite it in their filings, switching suppliers is a hassle.", "valuation_en": "No equity valuation can be found. The only reference point is borrowing: a $185M facility, about three times third-party estimated annual revenue, which is a fairly heavy debt load.", "risk_en": "The supply squeeze may last only two or three years: Niowave's new plant comes online in 2028 and TerraPower's $450M facility in 2029. It already dropped its molybdenum-99 business in 2023. Lenders rank ahead of shareholders in repayment.", "wrong_en": "Actinium-225 is no longer scarce once rivals' plants are running, and NorthStar has not locked in long-term contracts.", "exit_en": "Acquisition by a big pharma or radiopharmaceutical company, or IPO."}, {"id": "emulate", "name": "Emulate", "seg": "inputs", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 278000000.0, "what_zh": "芯片上培养活的人体肝组织，在人体试验前测药伤不伤肝", "what_en": "Grows living human liver tissue on chips to test whether drugs damage the liver before human trials"}, {"id": "polyphron", "name": "Polyphron", "seg": "inputs", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 101500000.0, "what_zh": "在自动化工厂里量产人体组织，让 AI 设计的药先在上面试", "what_en": "Mass-produces human tissue in automated factories so AI-designed drugs can be tested on it first"}, {"id": "cellares", "name": "Cellares", "seg": "inputs", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 682000000.0, "what_zh": "用自动化“盒子工厂”替药企代工细胞疗法", "what_en": "Manufactures cell therapies for pharma under contract using automated \"box factories\""}, {"id": "nusano", "name": "Nusano", "seg": "inputs", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 115000000.0, "what_zh": "用自己的离子源技术生产医用放射性同位素", "what_en": "Produces medical radioisotopes with its own ion source technology"}, {"id": "ansa", "name": "Ansa Biotechnologies", "seg": "inputs", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 211000000.0, "what_zh": "用酶法合成长片段 DNA，给做 AI 蛋白和基因设计的人供货", "what_en": "Makes long DNA fragments by enzymatic synthesis and supplies people doing AI protein and gene design"}, {"id": "element", "name": "Element Biosciences", "seg": "inputs", "val": {"usd": null, "note_zh": "未公布", "note_en": "Not disclosed"}, "raised": 855000000.0, "what_zh": "做基因测序仪和耗材，和 Illumina 抢中通量市场", "what_en": "Makes gene sequencers and consumables and competes with Illumina for the mid-throughput market"}, {"id": "opentrons", "name": "Opentrons", "seg": "inputs", "val": {"usd": 170000000.0, "note_zh": "E 轮，2026 年 10 月，第三方数据", "note_en": "Series E, October 2026, third-party data"}, "raised": 300000000.0, "what_zh": "卖台式实验室机器人，自动做移液这类重复实验", "what_en": "Sells benchtop lab robots that automate repetitive experiments such as pipetting"}];
+const ASOF = "2026-12-28";
+</script>
+<script>
+{
+const T={
+ zh:{navNews:"每日新闻",navPriv:"一级市场",navScore:"打分榜",navPrice:"订阅",plans:"看订阅方案",sample:"免费读者可以看全部 30 家的名单和最近估值，另外四家（每个环节一家）开放完整卡片作样本：Isomorphic Labs、Basecamp Research、Paradigm Health、NorthStar。",kick:"BioRead 打分榜 · 一级市场",h1:"设计变便宜了，稀缺的是数据、病人和原料",
+  lede:"Scaling Law 正在从语言模型走进药物研发：算力、数据和模型一起放大，预测越来越准，设计新分子越来越便宜。真正越来越贵的，是 AI 自己做不出来的东西：独有的病人和生物数据、能招到病人的试验网络、关键原料和测试。我们用同一套五项标准，给 30 家没上市的公司打分。",
+  fC:"家公司",fS:"个环节",fK:"项标准",fA:"更新",mH:"我们怎么选、怎么打分",mSub:"只看两类公司：掌握算力的模型龙头，以及掌握算力的公司也离不开的稀缺供给。只有一层应用、没有自有数据和产能的，不收进来。",
+  crit:"标准",critOk:"达到「强」的样子",viewAs:"预览：",free:"免费读者",pro:"Pro 订阅",
+  tNote:"点任意一行看这家公司的完整卡片。评分只用公开资料，每个数都附出处；「不适用」表示这一项不适合这类公司。",
+  colCo:"公司",colWhat:"做什么",colVal:"最近估值",colRaised:"累计融资",colOpen:"",open:"打开",locked:"Pro",
+  tierH:"哪些免费，哪些付费",disc:"BioRead 是独立研究，不构成投资建议，也不是买卖任何证券的邀约。数字来自我们认为可靠的公开来源，可能不完整或有错，发现错误请写信 contact@bioread.ai。",
+  dWhat:"公司",dModel:"商业模式",dLogic:"为什么稀缺",dVal:"估值怎么看",dRisk:"风险",dWrong:"什么会推翻",dExit:"退出路径",dRounds:"历轮融资",dSrc:"来源",
+  rDate:"时间",rRound:"轮次与金额",rVal:"估值",rWho:"谁投的",gate:"完整卡片（商业模式、估值怎么看、风险、历轮融资、来源）是 Pro 内容。",all:"全部",na:"不适用",S:"强",M:"中",W:"弱",undisc:"未公布"},
+ en:{navNews:"News",navPriv:"Private markets",navScore:"Scorecard",navPrice:"Pricing",plans:"See plans",sample:"Free readers see all 30 companies with their latest valuation. Four full cards are open as samples, one per segment: Isomorphic Labs, Basecamp Research, Paradigm Health and NorthStar.",kick:"BioRead Scorecard · Private markets",h1:"Design got cheap. Data, patients and inputs did not.",
+  lede:"Scaling laws are reaching drug discovery: more compute, data and bigger models make predictions sharper and new molecules cheaper to design. What keeps getting scarcer is what AI cannot make for itself: exclusive patient and biological data, trial networks that can find patients, and key inputs and testing. We score 30 private companies on the same five criteria.",
+  fC:"companies",fS:"segments",fK:"criteria",fA:"updated",mH:"How we choose and score",mSub:"Two kinds of company only: the model leaders that own compute, and the scarce supply that compute owners still can't do without. A thin app layer or a single model without its own data or capacity is out.",
+  crit:"Criterion",critOk:"What “strong” looks like",viewAs:"Preview as:",free:"Free reader",pro:"Pro subscriber",
+  tNote:"Click any row for the full company card. Scores use public information only, with a source for every number; “N/A” means the criterion doesn't fit this kind of company.",
+  colCo:"Company",colWhat:"What it does",colVal:"Latest valuation",colRaised:"Total raised",colOpen:"",open:"Open",locked:"Pro",
+  tierH:"What's free and what's paid",disc:"BioRead is independent research. It is not investment advice and not an offer or solicitation to buy or sell any security. Figures come from public sources we believe reliable but may be incomplete or wrong. Spot an error? contact@bioread.ai",
+  dWhat:"Company",dModel:"Business model",dLogic:"Why it's scarce",dVal:"Valuation",dRisk:"Risks",dWrong:"What would prove it wrong",dExit:"Exit path",dRounds:"Funding history",dSrc:"Sources",
+  rDate:"Date",rRound:"Round and amount",rVal:"Valuation",rWho:"Investors",gate:"The full card (business model, valuation, risks, funding history, sources) is Pro content.",all:"All",na:"N/A",S:"Strong",M:"Medium",W:"Weak",undisc:"Undisclosed"}};
+const SEG={model:{zh:"模型龙头",en:"Model leaders",dzh:"自己掌握算力训药物模型。这一环会向第一名集中，后面的公司很难追。",den:"Train drug models on their own compute. This layer concentrates on the leader; followers struggle to catch up."},
+ data:{zh:"独有数据",en:"Exclusive data",dzh:"病人病历、基因、自己做实验攒下的数据。通用大模型拿不到，后来者要重走一遍。",den:"Patient records, genomes, data from their own experiments. General models can't get it; followers must start over."},
+ trials:{zh:"临床试验能力",en:"Clinical trials",dzh:"试验中心、病人招募、把试验做完的能力。药越多，病人越抢手。",den:"Trial sites, patient recruitment and the capacity to finish trials. More drugs make patients scarcer."},
+ inputs:{zh:"关键原料与测试",en:"Inputs and testing",dzh:"放射性原料、合规产能、替代动物试验的测试。不管谁的药胜出，都要向它们买。",den:"Isotopes, compliant capacity, tests that replace animal studies. Whoever's drug wins still buys from them."}};
+const CRIT=[["need",{zh:"不可或缺",en:"Indispensable"},{zh:"供应一断，客户的试验或生产就会停下",en:"If supply stops, customers' trials or production stop"}],
+ ["hard",{zh:"难以替代",en:"Hard to replace"},{zh:"对手要建厂、拿许可或签下医院，需要两年以上；就算通用模型免费提供同类功能，公司仍有工厂、许可或独家数据",en:"A rival needs two years or more to build a plant, get licensed or sign hospitals; even if general models offered the same thing free, the company still has plants, licences or exclusive data"}],
+ ["policy",{zh:"政策支持",en:"Policy support"},{zh:"有明确的法规推动客户采购",en:"A clear rule pushes customers to buy"}],
+ ["paying",{zh:"客户付费",en:"Paying customers"},{zh:"有具名客户和已签合同，最好公布了首付或收入",en:"Named customers and signed contracts, ideally with disclosed upfronts or revenue"}],
+ ["price",{zh:"价格清晰",en:"Price clarity"},{zh:"估值和每轮价格公开，能算出相对收入、首付或累计融资是几倍；以 5 亿到 50 亿美元为主，龙头可以例外",en:"Valuation and round prices are public, so multiples of revenue, upfronts or capital raised can be worked out; mostly $0.5B–$5B, leaders excepted"}]];
+let L="en",seg="all",sortK=null,sortD=-1;
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tx=(o,k)=>o?.[k+"_"+L]??o?.[k+"_zh"]??"";
+const money=v=>v==null?T[L].undisc:v>=1e9?"$"+(v/1e9).toFixed(v>=1e10?0:1).replace(/\.0$/,"")+"B":"$"+Math.round(v/1e6)+"M";
+const pill=s=>`<span class="pill ${s==="NA"?"N":s}">${esc(s==="NA"?T[L].na:T[L][s])}</span>`;
+const strong=c=>Object.values(c.scores||{}).filter(s=>s==="S").length;
+const pts=c=>Object.values(c.scores||{}).reduce((a,s)=>a+(s==="S"?2:s==="M"?1:0),0);
+function texts(){document.documentElement.lang=L==="zh"?"zh":"en";document.querySelectorAll("[data-t]").forEach(e=>e.textContent=T[L][e.dataset.t]);
+ $("lzh").setAttribute("aria-pressed",L==="zh");$("len").setAttribute("aria-pressed",L==="en");
+ $("figs").innerHTML=[[DATA.length,T[L].fC],[4,T[L].fS],[5,T[L].fK],[ASOF,T[L].fA]].map(([b,s])=>`<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+ $("map").innerHTML=Object.entries(SEG).map(([k,v])=>`<div><h3>${esc(v[L])}</h3><p>${esc(L==="zh"?v.dzh:v.den)}</p><p class="num">${DATA.filter(c=>c.seg===k).length}</p></div>`).join("");
+ $("crit").innerHTML=`<thead><tr><th>${T[L].crit}</th><th>${T[L].critOk}</th></tr></thead><tbody>`+CRIT.map(c=>`<tr><td>${esc(c[1][L])}</td><td>${esc(c[2][L])}</td></tr>`).join("")+"</tbody>";
+ $("chips").innerHTML=[["all",T[L].all],...Object.entries(SEG).map(([k,v])=>[k,v[L]])].map(([k,n])=>`<button data-s="${k}" aria-pressed="${seg===k}">${esc(n)}</button>`).join("");
+ $("tg").innerHTML=TIERS[L].map(t=>`<div><h3>${esc(t.h)}</h3><div class="p num">${esc(t.p)}</div><ul>${t.li.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+ table();}
+const TIERS={zh:[{h:"免费",p:"$0",li:["30 家名单：公司、环节、一句话介绍","最近一轮的金额和估值","评分标准和每月更新说明"]},{h:"Pro",p:"每月 $49（建议价）",li:["五项评分和每项的依据","每家公司的完整卡片：商业模式、估值怎么看、风险、什么会推翻","历轮融资表和全部来源","有变化当天提醒：新一轮、合作首付、试验登记改动"]},{h:"机构版",p:"每年 $12,000 起（建议价）",li:["全公司使用、表格下载","自选公司的周一简报","按需加做公司"]}],
+ en:[{h:"Free",p:"$0",li:["The 30-company list: name, segment, one line on what it does","Latest round and valuation","Scoring method and monthly update notes"]},{h:"Pro",p:"$49 a month (proposed)",li:["All five scores with the evidence for each","Full card per company: business model, valuation, risks, what would prove it wrong","Funding history and every source","Same-day alerts: new rounds, deal upfronts, trial-record changes"]},{h:"Institutional",p:"From $12,000 a year (proposed)",li:["Team-wide access and downloads","Monday brief on the companies you pick","Companies added on request"]}]};
+function rows(){let r=DATA.filter(c=>seg==="all"||c.seg===seg);
+ if(sortK){r=[...r].sort((a,b)=>{const v=x=>sortK==="val"?(x.val?.usd??-1):sortK==="raised"?(x.raised??-1):sortK==="pts"?pts(x):(({S:3,M:2,W:1,NA:0})[(x.scores||{})[sortK]]??-1);return (v(a)-v(b))*sortD})}
+ return r}
+function table(){const h=T[L];const th=(k,n)=>`<th scope="col"><button data-k="${k}">${esc(n)}${sortK===k?(sortD<0?" ↓":" ↑"):""}</button></th>`;
+ $("tb").innerHTML=`<thead><tr><th scope="col">${h.colCo}</th><th scope="col">${h.colWhat}</th>${th("val",h.colVal)}${th("raised",h.colRaised)}${CRIT.map(c=>th(c[0],c[1][L])).join("")}<th scope="col"></th></tr></thead><tbody>`+
+ rows().map(c=>`<tr class="row" data-id="${esc(c.id)}"><td class="name"><b>${esc(c.name)}</b><span>${esc(SEG[c.seg][L])}</span></td><td class="what">${esc(tx(c,"what"))}</td><td class="num">${esc(c.val?.usd!=null?money(c.val.usd):h.undisc)}<br><span style="color:var(--mu);font-size:12px">${esc(tx(c.val,"note"))}</span></td><td class="num">${esc(money(c.raised))}</td>${CRIT.map(k=>`<td>${c.scores?pill(c.scores[k[0]]):`<span class="lock">🔒 ${h.locked}</span>`}</td>`).join("")}<td><button class="open" data-id="${esc(c.id)}">${h.open}</button></td></tr>`).join("")+"</tbody>";}
+function card(id){const c=DATA.find(x=>x.id===id);if(!c)return;const h=T[L];
+ $("dname").textContent=c.name;$("dtag").textContent=SEG[c.seg][L]+" · "+(c.val?.usd!=null?money(c.val.usd):h.undisc)+(tx(c.val,"note")?" · "+tx(c.val,"note"):"");
+ const sc=!c.scores?"":`<div class="sc">${CRIT.map(k=>`<span>${esc(k[1][L])} ${pill(c.scores[k[0]])}</span>`).join("")}</div>`;
+ const f=[["dWhat","what_long"],["dModel","model"],["dLogic","logic"],["dVal","valuation"],["dRisk","risk"],["dWrong","wrong"],["dExit","exit"]];
+ const body=c.scores?sc+`<dl>${f.map(([a,b])=>tx(c,b)?`<dt>${h[a]}</dt><dd>${esc(tx(c,b))}</dd>`:"").join("")}</dl>`+
+  (c.rounds?.length?`<h3>${h.dRounds}</h3><div class="scroll"><table class="stack"><thead><tr><th>${h.rDate}</th><th>${h.rRound}</th><th>${h.rVal}</th><th>${h.rWho}</th></tr></thead><tbody>${c.rounds.map(r=>`<tr><td class="num">${esc(r.date)}</td><td>${esc(tx(r,"round"))}</td><td class="num">${esc(r.val??"")}</td><td>${esc(tx(r,"who"))}</td></tr>`).join("")}</tbody></table></div>`:"")+
+  `<div class="src">${h.dSrc}: ${c.sources.map((s,i)=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">[${i+1}] ${esc(s.label)}</a>`).join(" · ")}</div>`
+  :`<dl><dt>${h.dWhat}</dt><dd>${esc(tx(c,"what"))}</dd></dl><div class="gate">🔒 ${h.gate} <a href="pricing.html">${h.plans}</a></div>`;
+ $("dbody").innerHTML=body;const d=$("dlg");if(!d.open)d.showModal();d.scrollTop=0;}
+document.addEventListener("click",e=>{const s=e.target.closest("[data-s]");if(s){seg=s.dataset.s;texts();return}
+ const k=e.target.closest("th [data-k]");if(k){const n=k.dataset.k;sortD=sortK===n?-sortD:-1;sortK=n;table();return}
+ const r=e.target.closest("[data-id]");if(r){card(r.dataset.id);try{history.replaceState(null,"","#"+r.dataset.id)}catch(_){}}});
+$("dclose").onclick=()=>$("dlg").close();
+$("dlg").addEventListener("close",()=>{try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}});
+$("lzh").onclick=()=>{L="zh";texts()};$("len").onclick=()=>{L="en";texts()};
+texts();
+const h0=location.hash.slice(1);if(h0&&DATA.some(c=>c.id===h0))card(h0);
+}
+</script>
+</body>
+</html>
