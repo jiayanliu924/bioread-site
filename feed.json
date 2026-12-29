@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "items": [
+  {
+   "date": "2026-12-29",
+   "cat": "Deals",
+   "title": "December's AI drug-discovery deals: the four that named a number add up to at least $4.2 billion in potential payments, while disclosed upfront cash is $45 million, about 1%",
+   "why": "Pharma is buying options on AI platforms, not paying for them: the other 99% arrives only if molecules survive animal studies, trials and launch, the steps AI has not sped up. Four of the month's nine deals gave no dollar terms at all.",
+   "source": "BioRead count of company releases",
+   "url": "https://bioread.ai/deals.html"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "Funding",
+   "title": "US AI drug-discovery rounds in December: $419 million across five disclosed rounds, $253 million of it to companies that generate their own lab data",
+   "why": "Money is following data, not models: Terray (chemistry), Polyphron (engineered human tissue) and Talus (live-cell data) raised to run experiments. China added at least ¥210 million across three disclosed rounds, plus Qijia's tens of millions.",
+   "source": "BioRead count; largest round via Unite.AI",
+   "url": "https://www.unite.ai/terray-therapeutics-raises-157m-series-c-to-scale-ai-drug-discovery/"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "Deals",
+   "title": "Lilly and Gilead each signed two AI-discovery deals in December: Lilly with Biolojic Design and Edison Scientific, Gilead with Genesis Molecular AI and Chai Discovery",
+   "why": "Big pharma is spreading bets across several AI vendors and testing them first; Gilead adopted Chai's platform only after a wet-lab evaluation. Platforms are being bought like lab tools, not acquired.",
+   "source": "Fierce Biotech; BioSpace; Unite.AI",
+   "url": "https://unite.ai/gilead-to-use-chai-discoverys-ai-platform-after-wet-lab-evaluation/"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "Lab capacity",
+   "title": "China's lab-monkey asking price, ¥220,000-260,000 in December, sits 17-38% above the last government award we can find, ¥188,000 in August",
+   "why": "Until a published award clears ¥220,000, December's prices are asks, not trades. That is the test we are tracking: whether such an award appears by June 30, 2027.",
+   "source": "BioRead Lab Monkey Price Index (Stockstar; Huxiu)",
+   "url": "https://bioread.ai/monkey.html"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "Funding",
+   "title": "Suzhou-based Qijia Technology, which grows human organoids to produce training data for AI 'virtual organ' models, closes a Pre-A round of tens of millions of yuan led by Huafang Capital and Shanghai Sci-Tech Venture Capital",
+   "why": "Organoid makers are repositioning as AI data suppliers, because human-relevant biology at scale is scarcer than models. The exact amount is undisclosed, and the 20-plus products figure is the company's own.",
+   "source": "PEdaily",
+   "url": "https://news.pedaily.cn/202612/573761.shtml"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "Regulation",
+   "title": "Shanghai's biomanufacturing action plan aims for 10 leading companies, 1-2 industry clusters and 3-5 shared proof-of-concept and pilot platforms by 2029, and calls for AI models and agents for nucleic acid, protein and enzyme design",
+   "why": "It funds the design layer and the pilot plants together, the pairing that turns AI designs into product. These are targets with no money attached, and the plan covers biomanufacturing broadly, not just drugs.",
+   "source": "China News Service",
+   "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756217.shtml"
+  },
   {
    "date": "2026-12-28",
    "cat": "Funding",
@@ -8,6 +56,14 @@
    "why": "Small round with no stage disclosed; its 99.5% structure-recognition accuracy is the company's own figure on public test sets.",
    "source": "PEdaily",
    "url": "https://news.pedaily.cn/202612/573754.shtml"
+  },
+  {
+   "date": "2026-12-27",
+   "cat": "Regulation",
+   "title": "The OMB list of 'biotechnology companies of concern', due Dec 18, was still unpublished as of Dec 27, with no new release date",
+   "why": "Until it is out, US sponsors cannot know which Chinese CROs the law will cover; Sen. Jim Banks has pushed for WuXi AppTec to be named. The industry's explanation for the delay, a new 90-day response step, is not official.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/27/wuxi-apptec-dropped-from-us-military-companies-list"
   },
   {
    "date": "2026-12-23",
@@ -43,6 +99,22 @@
   },
   {
    "date": "2026-12-21",
+   "cat": "Clinical",
+   "title": "ReviR Therapeutics completes Phase 1 dosing in China for RTX-117, an oral eIF2B activator designed with XtalPi's AI and robotics platform, and plans a Charcot-Marie-Tooth Phase 2 in the first half of 2027",
+   "why": "AI plus robotics got this molecule into people; Phase 2 is where AI-derived drugs have performed no better than average, so that is the readout that counts. Safety and PK are preliminary and company-reported; participant numbers were not disclosed.",
+   "source": "PR Newswire (ReviR release)",
+   "url": "https://en.prnasia.com/releases/global/revir-therapeutics-completes-dosing-in-phase-1-study-of-ai-enabled-drug-candidate-rtx-117-and-plans-phase-2-study-in-charcot-marie-tooth-disease-561409.shtml"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "Deals",
+   "title": "Ipsen licenses a preclinical antibody-drug conjugate for blood cancers from Corellia in a deal worth up to $880 million including upfront and milestones",
+   "why": "Once a molecule exists, pharma pays for the asset rather than the platform. The upfront share of the $880 million was not disclosed.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/ipsen-strengthens-adc-pipeline-880m-deal-preclinical-blood-cancer-asset"
+  },
+  {
+   "date": "2026-12-21",
    "cat": "Lab supply",
    "title": "Haoyuan Chemexpress shares hit the 20% daily limit after its MCE unit appeared as a reagent supplier in the materials list of Anthropic's conjectures paper",
    "why": "The company said the order was no different from any other customer's. Protein suppliers Sino Biological and ACROBiosystems also hit the limit that day.",
@@ -58,12 +130,28 @@
    "url": "https://www.scmp.com/business/china-business/article/3378846/genscript-shares-surge-13-hong-kong-ai-drug-discovery-fuels-reports-expansion"
   },
   {
-   "date": "2026-12-17",
-   "cat": "AI labs",
-   "title": "Anthropic publishes a catalog of several hundred Claude-generated biology conjectures; four have preliminary lab support",
-   "why": "Most leads are untested. The often-quoted count of 270 comes from media, not Anthropic.",
-   "source": "Anthropic",
-   "url": "https://www.anthropic.com/conjectures"
+   "date": "2026-12-18",
+   "cat": "Deals",
+   "title": "Lilly starts a multi-year collaboration with Edison Scientific to build AI agents for molecule discovery",
+   "why": "Agents for the research loop are moving from demos into pharma contracts. No financial terms were disclosed.",
+   "source": "MobiHealthNews",
+   "url": "https://mobihealthnews.com/news/edison-scientific-eli-lilly-partner-develop-ai-agents-drug-discovery"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "Funding",
+   "title": "Shanghai-based Biowings raises a seed round of more than ¥100 million led by Qiming Venture Partners for AI-engineered protein drugs",
+   "why": "A nine-figure-yuan seed shows Chinese investors paying for AI protein design tied to an in-house pipeline. It is seed stage, so there is no clinical data yet.",
+   "source": "PEdaily via Sina",
+   "url": "https://finance.sina.cn/tech/2026-12-18/detail-inkephqw0669756.d.html?vt=4"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "AI drugs",
+   "title": "An independent audit of 107 AI-derived molecules finds 71% pass Phase I (35 of 49) but only 28% move on from Phase II (7 of 25), against industry medians of 54% and 32%",
+   "why": "AI is getting molecules through safety, not yet making them work better in patients; the bottleneck has moved to Phase II biology. Neither gap is statistically significant, and the paper counts every announced stop as a failure.",
+   "source": "AI Chemistry (MDPI)",
+   "url": "https://www.mdpi.com/3042-6723/1/4/23"
   },
   {
    "date": "2026-12-18",
@@ -74,12 +162,132 @@
    "url": "https://www.mdpi.com/3042-6723/1/4/23"
   },
   {
+   "date": "2026-12-17",
+   "cat": "Clinical",
+   "title": "Iambic files an IND for IAM-C1, a dual CDK2/4 inhibitor for HR+/HER2- breast cancer, its third clinical candidate and second IND in three months",
+   "why": "IND cadence is becoming the scoreboard for AI design platforms. The edge over palbociclib (78% vs 24% tumor growth inhibition in mouse models) is preclinical, and the trial needs FDA clearance to start.",
+   "source": "GlobeNewswire (Iambic release)",
+   "url": "https://finviz.com/news/434653/iambic-submits-ind-for-iam-c1-a-selective-dual-cdk24-inhibitor-the-third-clinical-candidate-designed-using-its-molecular-superintelligence-platform"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "AI labs",
+   "title": "Anthropic publishes a catalog of several hundred Claude-generated biology conjectures; four have preliminary lab support",
+   "why": "Most leads are untested. The often-quoted count of 270 comes from media, not Anthropic.",
+   "source": "Anthropic",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Funding",
+   "title": "Terray Therapeutics closes an oversubscribed $157 million Series C led by Apandion for its AI small-molecule platform built on in-house experimental data",
+   "why": "The month's largest AI-discovery round went to a company whose edge is its own chemistry data. The next signal to watch is clinical entry, not model releases.",
+   "source": "Unite.AI",
+   "url": "https://www.unite.ai/terray-therapeutics-raises-157m-series-c-to-scale-ai-drug-discovery/"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Funding",
+   "title": "Polyphron raises an $82 million Series A led by Oak HC/FT to grow engineered human tissue that trains drug-response AI",
+   "why": "If engineered tissue predicts human response well enough, it competes with animal studies, the bottleneck we track. Regulators have not said how much of that evidence they will accept.",
+   "source": "Wilson Sonsini",
+   "url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-polyphron-on-dollar82-million-series-a.html"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "Deals",
+   "title": "Chugai pays Frontier Medicines $20 million upfront for oncology targets found with its CovalentAI platform, with up to $1.026 billion more in milestones",
+   "why": "Upfront is about 2% of the milestone figure, in line with the month, and Chugai takes over from lead optimization, so the AI company's paid role ends early in the chain.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/roches-chugai-taps-frontier-1b-oncology-discovery-pact"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Deals",
+   "title": "AbbVie signs Latent Labs to build antibody-design models exclusive to AbbVie in immunology, neuroscience and oncology; Latent also discloses $75 million raised in total",
+   "why": "Customer-exclusive models are a new product shape: pharma wants its own version, not a shared tool. No financial terms were given, so the deal's size is unknown.",
+   "source": "AbbVie",
+   "url": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Funding",
+   "title": "Tacit Labs raises a $48 million Series A co-led by Sequoia and a16z to improve frontier AI models on drug discovery and development tasks",
+   "why": "This is a bet that general frontier models, not specialist biotechs, will do more of the designing, with evaluation and expert data as the business. Use of funds was not stated.",
+   "source": "Fortune",
+   "url": "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia/"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "Funding",
+   "title": "Valkai, which builds AI agents for pharma's clinical, regulatory and commercial work, raises a Series B led by Index Ventures at a $1.5 billion valuation",
+   "why": "Investors are paying unicorn prices for AI aimed at the slow end of drug development, trials and filings, rather than discovery. The new round's size was not disclosed; more than $250 million is the cumulative total.",
+   "source": "The AI Landscape",
+   "url": "https://theailandscape.com/news/valkai-1-5-billion-valuation-series-b/"
+  },
+  {
+   "date": "2026-12-09",
+   "cat": "Clinical",
+   "title": "Menarini's MEN2312, discovered by Insilico, has 88 patients with ER+/HER2- advanced breast cancer enrolled in Phase 1, alone and with elacestrant or fulvestrant",
+   "why": "Enrollment is the only hard number so far; the release gave no response or safety data, which decide whether it clears the Phase II hurdle where AI-derived drugs have not beaten average.",
+   "source": "PR Newswire via TechNode",
+   "url": "https://technode.global/prnasia/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "Regulation",
+   "title": "China's drug regulator adopts ICH M11 structured electronic trial protocols for clinical trial applications filed from June 8, 2027",
+   "why": "Structured protocols turn trial designs into machine-readable data, the input AI trial-design tools need, and China moves to them within six months.",
+   "source": "NMPA Announcement 2026 No. 118 (via PharnexCloud)",
+   "url": "https://www.pharnexcloud.com/data/zcfg_909df4c154ae8c736047a8c6cfe89e05.html"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "Funding",
+   "title": "Epana launches with $118 million from Dimension, Perceptive and Hummingbird, with Lilly participating, to build an immune foundation model for autoimmune drugs",
+   "why": "Lilly sits on both sides of December's AI market, as partner and as investor. The model is trained on patient-sample data, and that dataset is harder to copy than the model.",
+   "source": "Epana",
+   "url": "https://www.epana.bio/news/epana-launches-with-118-million"
+  },
+  {
    "date": "2026-12-04",
    "cat": "Lab capacity",
    "title": "China lab-monkey quotes sit mostly between ¥220,000 and ¥260,000 per animal",
    "why": "Asking prices, not deals. The last government award we found was ¥188,000 in August.",
    "source": "21st Century Business Herald",
    "url": "https://m.21jingji.com/article/20261204/herald/5016ca090ae31ae7756af427f17f27e0.html"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "Clinical",
+   "title": "Insilico doses one person, its founder and CEO, with ISM9528 in an early Phase 1 in Abu Dhabi; single oral doses of 25, 45 and 90 mg gave dose-proportional exposure and a half-life of about 9 hours",
+   "why": "A one-person study shows speed, not safety or efficacy. It shows the race is now for the earliest human data.",
+   "source": "EurekAlert (Insilico release)",
+   "url": "https://www.eurekalert.org/news-releases/1154279"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "Deals",
+   "title": "Gilead expands its Genesis Molecular AI alliance to five targets with $25 million upfront and up to $1.3 billion in milestones across the alliance",
+   "why": "A repeat buyer is a stronger signal than a new logo: Gilead paid $35 million upfront in 2024 and came back. Upfront is about 2% of the milestone figure.",
+   "source": "Fierce Biotech",
+   "url": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "Lab capacity",
+   "title": "WuXi Biologics agrees to buy a Hangzhou site with about 90,000 L of planned capacity, lifting planned global drug-substance capacity about 20% to over 600,000 L",
+   "why": "China's largest biologics CDMO is adding capacity while the BIOSECURE list is still pending, a bet that demand outruns US policy risk. These are planned figures; the first facility starts in 2027.",
+   "source": "BioPharm International",
+   "url": "https://www.biopharminternational.com/view/wuxi-biologics-to-acquire-hangzhou-site-adding-high-potency-biologics-and-cartridge-filling-capacity"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "Deals",
+   "title": "Lilly signs a multi-target antibody deal with Biolojic Design and takes an equity stake, with milestones that may exceed $1 billion",
+   "why": "Paying in equity as well as milestones suggests Lilly wants a seat at the platform, not just the molecules. Upfront and equity amounts were not disclosed.",
+   "source": "BioSpace (Biolojic release)",
+   "url": "https://biospace.com/press-releases/biolojic-design-announces-multi-target-collaboration-with-lilly-to-discover-and-develop-multibody-therapeutics-using-biolojics-ai-driven-design-platform"
   },
   {
    "date": "2026-11-30",
