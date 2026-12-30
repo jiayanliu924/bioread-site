@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "items": [
+  {
+   "date": "2026-12-30",
+   "cat": "Deals",
+   "title": "December's AI-discovery deals, updated: 14 tracked; the five that named a number total at least $4.6 billion in potential payments against about $47 million disclosed upfront, and eight gave no dollar terms",
+   "why": "Pharma is paying for AI in two ways: option-style asset licences with large, mostly contingent headlines, and service contracts for AI tools and robotic labs (Medra, Converge, LabGenius, Chai, Edison) whose prices stay private. Only the first kind shows a price. This is BioRead's own tally, not a census; GI Innovation's won figures use Herald Business's $377 million conversion, and Biolojic's 'over $1 billion' counts as a floor.",
+   "source": "BioRead count of company releases",
+   "url": "https://bioread.ai/news.html"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "Funding",
+   "title": "December AI-bio rounds: all six US rounds we tracked gave an exact amount, $509 million in total; none of the seven Chinese rounds did, six giving only bands such as 'over ¥100 million' and one no figure at all",
+   "why": "US and Chinese funding totals cannot be compared like for like: Chinese tallies are floors, and the bands hide whether money is concentrating in a few companies. The US figure adds BostonGene's $90 million to last week's count; the Chinese rounds are Biowings, Tongyuankang, Atomflow, Qijia, Vitaura, Taisheng and Foundry Bio.",
+   "source": "BioRead count of company releases",
+   "url": "https://bioread.ai/private.html"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "Funding",
+   "title": "Guangdong-based Foundry Bio, which uses generative AI to design proteins for anti-aging products and drugs, raises a round of tens of millions of US dollars led by Yunqi Partners, with Baidu Ventures joining",
+   "why": "Selling consumer anti-aging products alongside drug programmes gives an AI protein designer revenue years before any trial, and part of the money goes to building experimental validation, the step AI does not replace. The round's stage and exact size were not disclosed.",
+   "source": "PEdaily",
+   "url": "https://news.pedaily.cn/202612/573855.shtml"
+  },
   {
    "date": "2026-12-29",
    "cat": "Deals",
@@ -35,6 +59,14 @@
   },
   {
    "date": "2026-12-28",
+   "cat": "Deals",
+   "title": "Yuhan licenses three preclinical allergy fusion proteins from GI Innovation for KRW 2.5 billion upfront, in a deal worth up to KRW 503.5 billion (about $377 million)",
+   "why": "Upfront is 0.5% of the headline, half December's average: the licensee pays almost nothing until the molecules work. GI Innovation credits its AI-driven design platform for the candidates, which is the company's description; royalties come on top.",
+   "source": "Asia Economy; Herald Business",
+   "url": "https://view.asiae.co.kr/en/article/2026122818360571041"
+  },
+  {
+   "date": "2026-12-28",
    "cat": "Funding",
    "title": "Suzhou-based Qijia Technology, which grows human organoids to produce training data for AI 'virtual organ' models, closes a Pre-A round of tens of millions of yuan led by Huafang Capital and Shanghai Sci-Tech Venture Capital",
    "why": "Organoid makers are repositioning as AI data suppliers, because human-relevant biology at scale is scarcer than models. The exact amount is undisclosed, and the 20-plus products figure is the company's own.",
@@ -59,11 +91,27 @@
   },
   {
    "date": "2026-12-27",
+   "cat": "Models",
+   "title": "DeeproteoX launches AchillesFM, a proteomics foundation model it says was trained on a proprietary 10-billion-scale proteome corpus covering 12 disease areas and more than 30 tissue and cell types",
+   "why": "The pitch is the dataset, not the architecture, which is where value in AI biology is moving. Every figure is self-reported in a paid release, including 'up to 88%' accuracy that the company says is computational reconstruction, not diagnostic performance; there are no public weights, paper or benchmark.",
+   "source": "GlobeNewswire (DeeproteoX release)",
+   "url": "https://globenewswire.com/news-release/2026/12/28/3427572/0/en/deeproteox-debuts-achillesfm-biological-intelligence-in-health-drug-discovery-and-biomanufacturing.html"
+  },
+  {
+   "date": "2026-12-27",
    "cat": "Regulation",
    "title": "The OMB list of 'biotechnology companies of concern', due Dec 18, was still unpublished as of Dec 27, with no new release date",
    "why": "Until it is out, US sponsors cannot know which Chinese CROs the law will cover; Sen. Jim Banks has pushed for WuXi AppTec to be named. The industry's explanation for the delay, a new 90-day response step, is not official.",
    "source": "Seoul Economic Daily",
    "url": "https://en.sedaily.com/world/2026/12/27/wuxi-apptec-dropped-from-us-military-companies-list"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "Lab capacity",
+   "title": "Contract liabilities at the 29 companies in Shenwan's medical R&D outsourcing index rose 40.6% year on year by end-September, the fastest since late 2022; Pharmaron's nine-month new orders grew over 30% (CDMO over 40%) and Tigermed's nearly 30%",
+   "why": "Prepaid orders lead revenue, so demand for China's outsourced labs is still rising into 2027, the same demand that is lifting monkey prices. The tally is Huaan Securities', the data stops at September, and order growth is company-reported.",
+   "source": "10jqka (Huaan Securities data)",
+   "url": "https://news.10jqka.com.cn/20261224/c683231296.shtml"
   },
   {
    "date": "2026-12-23",
@@ -96,6 +144,14 @@
    "why": "All figures are the company's own, including its $7.9 billion tally for the year's five largest cyclic-peptide deals.",
    "source": "EurekAlert (Insilico release)",
    "url": "https://www.eurekalert.org/news-releases/1157040"
+  },
+  {
+   "date": "2026-12-21",
+   "cat": "Funding",
+   "title": "Shenzhen-based Taisheng Bio, a peptide-drug developer that uses AI peptide-design models, raises a Pre-A+ round of nearly ¥100 million from investors including Zhongshan Anshi Pharmaceutical",
+   "why": "Its pitch is hundreds of millions of in-house peptide wet-lab data points, the same own-data story investors rewarded in the US this month. That data scale is the company's claim, no lead investor was named, and the amount is a band.",
+   "source": "Sina Tech (via China Venture)",
+   "url": "https://finance.sina.com.cn/tech/roll/2026-12-21/doc-inkeweav7677079.shtml"
   },
   {
    "date": "2026-12-21",
@@ -194,12 +250,36 @@
    "url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-polyphron-on-dollar82-million-series-a.html"
   },
   {
+   "date": "2026-12-15",
+   "cat": "Clinical",
+   "title": "Absci's AI-designed antibody ABS-201 added 30.6 non-vellus hairs per cm² over placebo at 26 weeks at its lowest dose, 300 mg, in an interim Phase 1/2a hair-loss readout",
+   "why": "Efficacy signals from AI-designed antibodies in people are still rare, and this one is in a mass-market condition rather than a rare disease. The data are interim and company-reported, the trial's primary endpoint is safety, participant numbers were not given, and full results are due in Q2 2027.",
+   "source": "GlobeNewswire (Absci release) via Finviz",
+   "url": "https://finviz.com/news/433523/absci-announces-positive-interim-proof-of-concept-phase-12a-data-from-the-headline-trial-of-abs-201-in-pattern-hair-loss"
+  },
+  {
+   "date": "2026-12-14",
+   "cat": "Funding",
+   "title": "Vitaura, a Chinese virtual-cell AI startup building its own lab for single-cell perturbation data, closes two back-to-back rounds from five investors; amounts were not disclosed",
+   "why": "Virtual-cell startups are raising to make data, not just models: Vitaura plans a first dataset of 100 million perturbed cells. That dataset is a plan, the lab is only initially built, and its 50-million-cells-a-year capacity is a projection.",
+   "source": "PEdaily",
+   "url": "https://news.pedaily.cn/202612/573176.shtml"
+  },
+  {
    "date": "2026-12-14",
    "cat": "Deals",
    "title": "Chugai pays Frontier Medicines $20 million upfront for oncology targets found with its CovalentAI platform, with up to $1.026 billion more in milestones",
    "why": "Upfront is about 2% of the milestone figure, in line with the month, and Chugai takes over from lead optimization, so the AI company's paid role ends early in the chain.",
    "source": "Fierce Biotech",
    "url": "https://www.fiercebiotech.com/biotech/roches-chugai-taps-frontier-1b-oncology-discovery-pact"
+  },
+  {
+   "date": "2026-12-12",
+   "cat": "Clinical",
+   "title": "FDA clears Soley Therapeutics' IND for STX-0801, an oral small molecule for relapsed or refractory AML found on its automated AI-enabled cell-profiling platform; Phase 1 is planned for early 2027",
+   "why": "The platform's input is live-cell and spatial protein data that Soley generates itself, the same own-lab-data model investors backed this month. The evidence so far is preclinical, and the release gave no efficacy or trial-size figures.",
+   "source": "Business Wire (Soley release) via FinancialContent",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-12-soley-therapeutics-presents-data-at-ash-2026-on-stx-0801-highlighting-multi-pathway-activity-and-combination-therapy-synergy-in-aml-and-announces-fda-ind-clearance"
   },
   {
    "date": "2026-12-10",
@@ -235,6 +315,14 @@
   },
   {
    "date": "2026-12-08",
+   "cat": "Deals",
+   "title": "Bristol Myers Squibb will use Medra's robotic 'Physical AI Scientist' platform for high-throughput protein expression, purification and analytics, connected to BMS's own machine-learning systems",
+   "why": "Pharma is now paying to automate the wet-lab half of the AI loop, the step that sets how fast designs get tested. No financial terms or throughput figures were disclosed.",
+   "source": "BioSpace (Medra release)",
+   "url": "https://www.biospace.com/press-releases/medra-announces-collaboration-with-bristol-myers-squibb-to-advance-closed-loop-therapeutic-discovery"
+  },
+  {
+   "date": "2026-12-08",
    "cat": "Regulation",
    "title": "China's drug regulator adopts ICH M11 structured electronic trial protocols for clinical trial applications filed from June 8, 2027",
    "why": "Structured protocols turn trial designs into machine-readable data, the input AI trial-design tools need, and China moves to them within six months.",
@@ -259,6 +347,22 @@
   },
   {
    "date": "2026-12-02",
+   "cat": "Models",
+   "title": "NVIDIA releases two open 5-billion-parameter codon models, CodonFM-5B and CodonFM-5B-CDWT; guided designs raised expression nearly 4x for GFP and 2x for luciferase over wild type in human A549 cells",
+   "why": "AI is reaching manufacturing yield, where more protein per cell cuts cost directly. The results cover two reporter proteins in one cell line, from a study with Arc Institute and Ansa Bio, and come from NVIDIA's own write-up.",
+   "source": "NVIDIA Developer Blog",
+   "url": "https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "Funding",
+   "title": "BostonGene raises a $90 million Series B-2 led by new investor GKCC and unveils a simulation engine that models how tumors and the immune system respond to treatment",
+   "why": "Its asset is longitudinal patient data collected before and during treatment, which is harder to copy than the model built on it. The company itself calls the engine an R&D tool, not a validated way to predict individual patients' outcomes.",
+   "source": "Dealroom",
+   "url": "https://dealroom.co/news/178079-bostongene-raises-90m-to-simulate-how-tumors-resist-treatment/"
+  },
+  {
+   "date": "2026-12-02",
    "cat": "Clinical",
    "title": "Insilico doses one person, its founder and CEO, with ISM9528 in an early Phase 1 in Abu Dhabi; single oral doses of 25, 45 and 90 mg gave dose-proportional exposure and a half-life of about 9 hours",
    "why": "A one-person study shows speed, not safety or efficacy. It shows the race is now for the earliest human data.",
@@ -272,6 +376,14 @@
    "why": "A repeat buyer is a stronger signal than a new logo: Gilead paid $35 million upfront in 2024 and came back. Upfront is about 2% of the milestone figure.",
    "source": "Fierce Biotech",
    "url": "https://www.fiercebiotech.com/biotech/gilead-adds-targets-genesis-ai-alliance-expanded-13b-deal"
+  },
+  {
+   "date": "2026-12-01",
+   "cat": "Models",
+   "title": "Google DeepMind releases CellGemma, an open Apache-2.0 model trained on more than 564 million cell states to predict how cells respond to treatments; it beat a population-average baseline in all 32 of its benchmark tests",
+   "why": "When a big lab gives away a virtual-cell model, the model gets harder to sell and perturbation data becomes the scarce input. The benchmarks are DeepMind's own, and lab follow-up so far is in thyroid cancer cell lines, not animals or patients.",
+   "source": "Google DeepMind",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
   },
   {
    "date": "2026-12-01",
