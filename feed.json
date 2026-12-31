@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "items": [
+  {
+   "date": "2026-12-31",
+   "cat": "Clinical",
+   "title": "December's AI-drug clinical news, counted: of seven events we tracked, five were entries (three IND filings or clearances, two Phase 1 dosing updates) and two were early data sets; none was a Phase 2 or 3 result",
+   "why": "AI is filling the front of the pipeline quickly, but December said little about whether AI-made drugs work better: the only efficacy signal was Absci's interim hair-loss readout. The audit on our Dec 18 feed puts AI molecules' Phase II pass rate at 28% (7 of 25) against a 32% industry median, so Phase 2 is the test for 2027. This is BioRead's tally of items on our feed, not a census of all trials.",
+   "source": "BioRead count of company releases",
+   "url": "https://bioread.ai/clinical.html"
+  },
+  {
+   "date": "2026-12-31",
+   "cat": "Models",
+   "title": "December's AI-biology model releases, counted: of seven we tracked, four came with open weights or code and a fifth says its weights are open; IDPFold2 is the only one we saw published in a peer-reviewed journal",
+   "why": "Model weights are increasingly given away, so the scarce asset is the lab data used to train and test them; in the same month XtalPi advertised 500,000 experimental records and Salus raised money as a 'data engine'. Our tally covers only models on this feed; openness is as each developer stated, OCDDE's licence was not given, and most benchmarks were run by the developers themselves.",
+   "source": "BioRead count of model releases",
+   "url": "https://bioread.ai/models.html"
+  },
+  {
+   "date": "2026-12-30",
+   "cat": "Lab capacity",
+   "title": "XtalPi says it runs more than 300 automated AI experiment stations and has built up over 500,000 real experimental records, about 80% of them negative results",
+   "why": "What XtalPi is selling is the failure data that journals rarely publish and models need; its AI-for-science solutions revenue rose 136.4% to ¥193.5 million in the first half. All operating figures are company-stated, and the revenue is August's interim result restated in a Dec 30 feature, not new earnings.",
+   "source": "21st Century Business Herald",
+   "url": "https://www.21jingji.com/article/20261230/fe1e18dd640e1cf7fec9264863ebe2fe.html"
+  },
   {
    "date": "2026-12-30",
    "cat": "Deals",
@@ -24,6 +48,14 @@
    "why": "Selling consumer anti-aging products alongside drug programmes gives an AI protein designer revenue years before any trial, and part of the money goes to building experimental validation, the step AI does not replace. The round's stage and exact size were not disclosed.",
    "source": "PEdaily",
    "url": "https://news.pedaily.cn/202612/573855.shtml"
+  },
+  {
+   "date": "2026-12-29",
+   "cat": "Funding",
+   "title": "Shenzhen-based Salus BioMed, which makes gene sequencers and spatial-omics tools and pitches them as a data engine for AI science, raises a Series B of nearly ¥300 million co-led by diagnostics makers Hybribio and AmoyDx",
+   "why": "Strategic money from two listed diagnostics companies is following whoever owns the instruments that generate cell-level data; Salus also released its own 9-billion-parameter virtual-cell model, OCellus, in July. 'Nearly ¥300 million' is the company's rounding, no valuation was given, and the AI framing is Salus's own.",
+   "source": "PEdaily",
+   "url": "https://news.pedaily.cn/202612/573816.shtml"
   },
   {
    "date": "2026-12-29",
@@ -56,6 +88,14 @@
    "why": "Until a published award clears ¥220,000, December's prices are asks, not trades. That is the test we are tracking: whether such an award appears by June 30, 2027.",
    "source": "BioRead Lab Monkey Price Index (Stockstar; Huxiu)",
    "url": "https://bioread.ai/monkey.html"
+  },
+  {
+   "date": "2026-12-28",
+   "cat": "Funding",
+   "title": "Gewu Zhiyan, a Chinese startup pairing AI with automated experiments for drug, chemistry and materials R&D, closes a seed round led by Fudan Kechuang and an angel round led by Zhihua Investment, each of tens of millions of yuan",
+   "why": "Early Chinese money keeps backing dry-wet closed-loop labs, XtalPi's model at seed scale, because owning the robots lets a startup sell data and services before any drug works. Each round was given only as 'tens of millions of yuan' with no close dates, and the business spans materials as well as drugs.",
+   "source": "ChinaVenture",
+   "url": "https://m.chinaventure.com.cn/news/113-20261228-394653.html"
   },
   {
    "date": "2026-12-28",
@@ -112,6 +152,14 @@
    "why": "Prepaid orders lead revenue, so demand for China's outsourced labs is still rising into 2027, the same demand that is lifting monkey prices. The tally is Huaan Securities', the data stops at September, and order growth is company-reported.",
    "source": "10jqka (Huaan Securities data)",
    "url": "https://news.10jqka.com.cn/20261224/c683231296.shtml"
+  },
+  {
+   "date": "2026-12-23",
+   "cat": "Models",
+   "title": "SJTU-incubated Wujie Frontier releases FX-Bio-1215, a 125-billion-parameter mixture-of-experts bioinformatics model with about 6 billion active, scoring 84.93 on the Biomni-DA benchmark against 75.13 for the best general frontier model it tested",
+   "why": "Chinese teams are building biology-specific models to beat general frontier models on data-analysis agent tasks, and this one runs on DP Technology's compute and ships inside its BioMaster workbench, so it starts with distribution. Scores are the developer's own; the weights are described as open but we saw no download page, and the API is still on a waitlist.",
+   "source": "QbitAI",
+   "url": "https://www.qbitai.com/2026/12/518952.html"
   },
   {
    "date": "2026-12-23",
@@ -187,6 +235,14 @@
   },
   {
    "date": "2026-12-18",
+   "cat": "Models",
+   "title": "Insilico reports its inClinico model scored an AUROC of 0.805 in predicting outcomes across 939 trials completed in 2025, and 0.828 for efficacy on trials started from 2021",
+   "why": "If trial-outcome prediction held up, its value would be in choosing which programmes to fund, since Phase 2 is where most candidates fail. These are company-run tests, not peer-reviewed; plain accuracy on the 939 trials was 0.734, and AUROC rewards ranking trials rather than calling each one right.",
+   "source": "Insilico Medicine via EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1156735"
+  },
+  {
+   "date": "2026-12-18",
    "cat": "Deals",
    "title": "Lilly starts a multi-year collaboration with Edison Scientific to build AI agents for molecule discovery",
    "why": "Agents for the research loop are moving from demos into pharma contracts. No financial terms were disclosed.",
@@ -219,6 +275,22 @@
   },
   {
    "date": "2026-12-17",
+   "cat": "Deals",
+   "title": "Iambic receives a $4 million payment from Takeda for a second preclinical milestone, after $1 million for the first, in a February 2026 pact with potential milestones above $1.7 billion",
+   "why": "This is what AI-discovery deal money looks like when it actually arrives: $5 million in milestone cash ten months in, against a $1.7 billion headline. Early milestones are designed to be small, the upfront was paid but not disclosed, and most of the headline depends on clinical and sales success that may never come.",
+   "source": "Iambic via GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423456/0/en/iambic-achieves-second-preclinical-milestone-in-ai-driven-collaboration-with-takeda-triggering-4-million-payment.html"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "Models",
+   "title": "Xaira says Looped X-Cell, a version of its virtual-cell model that reuses the same weights across repeated prediction steps, had lower error than X-Cell on held-out gene perturbations in all four cell lines it tested",
+   "why": "AI drug startups are now competing on predicting how cells respond, the same bet DeepMind made with CellGemma this month. The loop is computational, not new lab experiments; results are self-reported in a company PDF with no weights or code, so outsiders cannot check them.",
+   "source": "Xaira Therapeutics",
+   "url": "https://www.xaira.com/news/looped-virtual-cell"
+  },
+  {
+   "date": "2026-12-17",
    "cat": "Clinical",
    "title": "Iambic files an IND for IAM-C1, a dual CDK2/4 inhibitor for HR+/HER2- breast cancer, its third clinical candidate and second IND in three months",
    "why": "IND cadence is becoming the scoreboard for AI design platforms. The edge over palbociclib (78% vs 24% tumor growth inhibition in mouse models) is preclinical, and the trial needs FDA clearance to start.",
@@ -232,6 +304,22 @@
    "why": "Most leads are untested. The often-quoted count of 270 comes from media, not Anthropic.",
    "source": "Anthropic",
    "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Models",
+   "title": "Shanghai Jiao Tong University and University of Copenhagen researchers publish IDPFold2 in Nature, an open model that predicts the range of shapes folded, disordered and multidomain proteins take, tested on more than 1,000 proteins",
+   "why": "With single structures well served by AlphaFold-type models, the open problem is motion and disorder, which decide whether flexible targets can be drugged; this one ships with open weights and MIT-licensed code. The claim of over 1,000 conformations in minutes is the authors' own, and ensembles are harder to benchmark than single structures.",
+   "source": "Xinhua",
+   "url": "https://www.xinhuanet.com/tech/20261218/00b3c8739aec40f095ada0e8d91ef6b1/c.html"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Models",
+   "title": "BAAI open-sources OCDDE v0.1, a drug-design engine that ranks potency without crystal structures, and reports a grouped correlation of 0.731 with measured affinity on an 873-complex benchmark, against 0.576 for Boltz-2",
+   "why": "Affinity ranking is where cheap compute substitutes for lab assays, and a free tool from a Beijing non-profit institute puts price pressure on paid software. The numbers come from BAAI's own run, and no licence was stated in the coverage we read.",
+   "source": "BAAI release via MarketersMedia",
+   "url": "https://news.marketersmedia.com/passing-the-geometry-test-open-ocdde-v01-for-steric-clashes-multi-mode-sar-and-crystal-free-potency/89213315"
   },
   {
    "date": "2026-12-16",
@@ -280,6 +368,14 @@
    "why": "The platform's input is live-cell and spatial protein data that Soley generates itself, the same own-lab-data model investors backed this month. The evidence so far is preclinical, and the release gave no efficacy or trial-size figures.",
    "source": "Business Wire (Soley release) via FinancialContent",
    "url": "https://www.financialcontent.com/article/bizwire-2026-12-12-soley-therapeutics-presents-data-at-ash-2026-on-stx-0801-highlighting-multi-pathway-activity-and-combination-therapy-synergy-in-aml-and-announces-fda-ind-clearance"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Regulation",
+   "title": "EMA opens consultation on a revised draft guideline for accepting new approach methodologies, including organoids, organ-on-chip and computer models, in place of animal tests; comments are due March 31, 2027",
+   "why": "Europe is building the rules that let lab-grown and in-silico data count in filings, the demand-side change that would eventually ease the monkey shortage. It is a draft; data sent through the new voluntary route are a safe harbour not used for decisions, and nothing changes for a filing until the guideline is final.",
+   "source": "European Medicines Agency",
+   "url": "https://www.ema.europa.eu/en/documents/scientific-guideline/draft-guideline-principles-regulatory-acceptance-new-approach-methodologies-nams-3rs-replacement-reduction-refinement-testing-approaches-revision-1_en.pdf"
   },
   {
    "date": "2026-12-10",
@@ -344,6 +440,14 @@
    "why": "Asking prices, not deals. The last government award we found was ¥188,000 in August.",
    "source": "21st Century Business Herald",
    "url": "https://m.21jingji.com/article/20261204/herald/5016ca090ae31ae7756af427f17f27e0.html"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "Lab capacity",
+   "title": "Novo Nordisk opens a $250 million, 200,000-square-foot AI R&D site in Waltham, Massachusetts, with a robotic lab it says can run experiments around the clock",
+   "why": "Big pharma is building automated wet labs next to its AI teams rather than renting capacity, which keeps the data in-house and narrows what CROs and robotic-lab startups can sell it. The $250 million and 24/7 claim are company-stated, the floor area is the whole site rather than the robotic lab, and the Novo Horizon incubator opens applications only in Q1 2027.",
+   "source": "Novo Nordisk via BioSpace",
+   "url": "https://www.biospace.com/press-releases/novo-opens-state-of-the-art-ai-lab-and-launches-global-incubator-program"
   },
   {
    "date": "2026-12-02",
