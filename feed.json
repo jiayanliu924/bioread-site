@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "items": [
+  {
+   "date": "2027-01-01",
+   "cat": "Lab capacity",
+   "title": "Q3 2026 outsourced-R&D demand, counted: all five gauges we track rose, with US book-to-bill of 1.09x to 1.22x (Charles River safety, IQVIA, Medpace) and Chinese backlogs up 36% at WuXi AppTec (¥76.7 billion) and 80% at JOINN (¥4.5 billion)",
+   "why": "JOINN, the monkey-dependent safety-testing lab, grew its backlog more than twice as fast as WuXi AppTec, so outsourced animal work is still expanding rather than being displaced by AI or organ-chips. Limits: these are Q3 figures reported in October and November; book-to-bill and backlog growth are different measures, Medpace's ratio is the Beroe authors' calculation, and JOINN's figures are rounded.",
+   "source": "BioRead count of company results, Beroe (Clinical Leader) and Pacific Securities",
+   "url": "https://bioread.ai/bottleneck.html"
+  },
   {
    "date": "2026-12-31",
    "cat": "Clinical",
@@ -235,6 +243,14 @@
   },
   {
    "date": "2026-12-18",
+   "cat": "Lab capacity",
+   "title": "Beroe analysts tell drug sponsors to lock in CRO rates and capacity early in 2027, pointing to record Q3 bookings such as IQVIA's $3.2 billion in R&D services (book-to-bill 1.2x) and Medpace's $873.4 million",
+   "why": "Clinical-trial capacity, not only preclinical, is tightening, and buyers are being told to pre-book, which hands pricing power to the CROs. Limits: this is an opinion column; its roughly two-quarter window before price rises and the $10-20 billion of work BIOSECURE could move away from Chinese providers are estimates, not reported figures.",
+   "source": "Clinical Leader (Beroe guest column)",
+   "url": "https://www.clinicalleader.com/doc/the-cro-booking-boom-is-a-warning-secure-rates-and-capacity-early-in-2027-0001"
+  },
+  {
+   "date": "2026-12-18",
    "cat": "Models",
    "title": "Insilico reports its inClinico model scored an AUROC of 0.805 in predicting outcomes across 939 trials completed in 2025, and 0.828 for efficacy on trials started from 2021",
    "why": "If trial-outcome prediction held up, its value would be in choosing which programmes to fund, since Phase 2 is where most candidates fail. These are company-run tests, not peer-reviewed; plain accuracy on the 939 trials was 0.734, and AUROC rewards ranking trials rather than calling each one right.",
@@ -307,6 +323,14 @@
   },
   {
    "date": "2026-12-16",
+   "cat": "Deals",
+   "title": "argenx completes its purchase of Unnatural Products, the AI-guided macrocyclic-peptide maker it agreed in November to buy for $550 million upfront and up to about $1.15 billion including CVRs",
+   "why": "Buyers are paying for discovery throughput: Unnatural pairs AI-guided design with massively parallel synthesis and direct-to-biology screening, so the lab engine was bought along with the models. Limits: the completion release restates no price, argenx already held a minority stake, and everything above $550 million is contingent value rights paid only if milestones are met.",
+   "source": "argenx",
+   "url": "https://argenx.com/news/2026/press-release-3423108"
+  },
+  {
+   "date": "2026-12-16",
    "cat": "Models",
    "title": "Shanghai Jiao Tong University and University of Copenhagen researchers publish IDPFold2 in Nature, an open model that predicts the range of shapes folded, disordered and multidomain proteins take, tested on more than 1,000 proteins",
    "why": "With single structures well served by AlphaFold-type models, the open problem is motion and disorder, which decide whether flexible targets can be drugged; this one ships with open weights and MIT-licensed code. The claim of over 1,000 conformations in minutes is the authors' own, and ensembles are harder to benchmark than single structures.",
@@ -339,6 +363,14 @@
   },
   {
    "date": "2026-12-15",
+   "cat": "Lab capacity",
+   "title": "DeepCyte and Xellar team up to predict drug toxicity by combining human organ-on-chip tests, single-cell readouts and AI trained on drug-response atlases of 'hundreds of thousands' of treated cells",
+   "why": "Startups are packaging chips plus AI as a service that competes for the safety-testing budgets now spent on animals. Limits: no money terms or validation results were given, the cell count is the company's own, and EMA's December draft says voluntarily submitted NAM data will not be used for approval decisions.",
+   "source": "BioSpace (company release)",
+   "url": "https://www.biospace.com/press-releases/deepcyte-and-xellar-announce-strategic-collaboration-uniting-human-organ-on-chip-single-cell-omics-and-ai-to-advance-drug-safety"
+  },
+  {
+   "date": "2026-12-15",
    "cat": "Clinical",
    "title": "Absci's AI-designed antibody ABS-201 added 30.6 non-vellus hairs per cm² over placebo at 26 weeks at its lowest dose, 300 mg, in an interim Phase 1/2a hair-loss readout",
    "why": "Efficacy signals from AI-designed antibodies in people are still rare, and this one is in a mass-market condition rather than a rare disease. The data are interim and company-reported, the trial's primary endpoint is safety, participant numbers were not given, and full results are due in Q2 2027.",
@@ -368,6 +400,22 @@
    "why": "The platform's input is live-cell and spatial protein data that Soley generates itself, the same own-lab-data model investors backed this month. The evidence so far is preclinical, and the release gave no efficacy or trial-size figures.",
    "source": "Business Wire (Soley release) via FinancialContent",
    "url": "https://www.financialcontent.com/article/bizwire-2026-12-12-soley-therapeutics-presents-data-at-ash-2026-on-stx-0801-highlighting-multi-pathway-activity-and-combination-therapy-synergy-in-aml-and-announces-fda-ind-clearance"
+  },
+  {
+   "date": "2026-12-11",
+   "cat": "Data",
+   "title": "Delightful AI exits stealth with a $12.5 million seed led by Nava Ventures to turn unpublished scientific and clinical records, including failed experiments and dropped drug programs, into reinforcement-learning environments for AI",
+   "why": "Negative results are becoming a traded input: the data labs never published is what bio models lack, and the company says more than 50 partner organizations supply it. Limits: no licensing terms, revenue or data volumes were disclosed, and the partner count is self-reported.",
+   "source": "Delightful AI via WebWire",
+   "url": "https://www.webwire.com/ViewPressRel.asp?aId=365421"
+  },
+  {
+   "date": "2026-12-10",
+   "cat": "Supply",
+   "title": "A Pacific Securities note tabulates five Chinese government cynomolgus-monkey awards since May 2025: the per-animal price rose from ¥88,000 (Oct 2025, 82 animals) to ¥188,000 (Aug 2026, 40 animals), 2.1 times",
+   "why": "State buyers are now paying more than double for smaller lots, yet even the latest award sits below December's ¥220,000-260,000 asking prices, so awards still lag the market. Limits: a broker's table citing government notices we have not opened; the October 2025 and August 2026 awards rest on this note alone.",
+   "source": "Pacific Securities (WuXi AppTec note)",
+   "url": "https://pdf.dfcfw.com/pdf/H3_AP202612101832571383_1.pdf"
   },
   {
    "date": "2026-12-10",
@@ -440,6 +488,14 @@
    "why": "Asking prices, not deals. The last government award we found was ¥188,000 in August.",
    "source": "21st Century Business Herald",
    "url": "https://m.21jingji.com/article/20261204/herald/5016ca090ae31ae7756af427f17f27e0.html"
+  },
+  {
+   "date": "2026-12-02",
+   "cat": "Models",
+   "title": "Université Laval's STED-FM, a self-supervised foundation model for STED super-resolution microscopy trained on nearly one million images, appears in Nature Methods with its dataset and code released",
+   "why": "Foundation models are moving from sequences into microscopy, where labs hold large unlabelled image archives, and open release makes this one a reusable base for cell-imaging work. Limits: an academic imaging tool, not a drug result; a preprint has circulated since 2025 and we could not confirm the journal's own publication date.",
+   "source": "Université Laval",
+   "url": "https://pressroom.ulaval.ca/2026/12/02/an-artificial-intelligence-model-to-transform-super-resolution-microscopy-13a26a31-84dd-43f2-a44f-93fcae943bd9"
   },
   {
    "date": "2026-12-02",
