@@ -1,6 +1,22 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "date": "2027-01-02",
+   "cat": "Deals",
+   "title": "BioRead count: with GSK-Onyx and Dong-A ST-TuneLab, December has eight pharma deals for AI tools, models, data or robotic labs, and none disclosed a price; the $47 million of upfront cash disclosed in the month's AI-discovery licences came from three molecule or target deals",
+   "why": "Pharma is buying AI two ways: asset licences that publish large contingent headlines, and access to data, models and automated labs that stays unpriced, so the part that looks most like recurring revenue for AI companies is the part nobody can size yet. Limits: BioRead's own tally, not a census; the eight are Medra, Converge, Latent Labs, LabGenius, Onyx, Edison, Chai and TuneLab; acquisitions such as argenx-Unnatural are excluded; Yuhan's KRW 2.5 billion upfront is converted at the rate implied by the $377 million headline.",
+   "source": "BioRead count of company and press announcements",
+   "url": "https://bioread.ai/deals.html#count-2027-01-02"
+  },
+  {
+   "date": "2027-01-02",
+   "cat": "Regulation",
+   "title": "BioRead count: four rule changes on animal testing and trial paperwork land in the first half of 2027 across the US, EU and China, on Feb 4, Mar 22, Mar 31 and Jun 8",
+   "why": "Regulators on three continents are rewriting the paperwork for non-animal evidence and leaner trials at the same time, which favors sponsors that already hold non-animal data and digital protocols. Limits: two of the four are still drafts open for comment, FDA's Feb 4 'animal' to 'nonclinical' wording change takes effect only if it draws no significant objections, and none of the four by itself requires fewer animal studies.",
+   "source": "BioRead count of Federal Register, EMA and NMPA notices",
+   "url": "https://public-inspection.federalregister.gov/2026-25972.pdf"
+  },
   {
    "date": "2027-01-01",
    "cat": "Lab capacity",
@@ -155,6 +171,14 @@
   },
   {
    "date": "2026-12-24",
+   "cat": "Data",
+   "title": "Korea's Dong-A ST joins Lilly's TuneLab, a federated-learning platform that trains shared models on member companies' data to predict ADME, toxicity and in-vivo pharmacokinetics; no fees or terms disclosed",
+   "why": "Lilly is turning its own experimental data into a club that other drugmakers join with theirs, so what gets pooled is measured outcomes rather than algorithms; TuneLab had more than 150 member companies by late November. Limits: this is a membership announcement with no results or fees, and it is unclear whether Dong-A was already in that count.",
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/24/dong-a-st-joins-eli-lillys-ai-drug-discovery-platform"
+  },
+  {
+   "date": "2026-12-24",
    "cat": "Lab capacity",
    "title": "Contract liabilities at the 29 companies in Shenwan's medical R&D outsourcing index rose 40.6% year on year by end-September, the fastest since late 2022; Pharmaron's nine-month new orders grew over 30% (CDMO over 40%) and Tigermed's nearly 30%",
    "why": "Prepaid orders lead revenue, so demand for China's outsourced labs is still rising into 2027, the same demand that is lifting monkey prices. The tally is Huaan Securities', the data stops at September, and order growth is company-reported.",
@@ -243,6 +267,14 @@
   },
   {
    "date": "2026-12-18",
+   "cat": "Regulation",
+   "title": "FDA proposes its first broad rewrite of sponsor and investigator rules for drug trials since 1987, adding risk-based quality management, calling CROs 'service providers' and replacing Form 1572 with signed investigator agreements; comments close March 22, 2027",
+   "why": "Less paperwork per site lowers the fixed cost of each early trial, which matters most to small AI-drug sponsors running one or two first-in-human programs; FDA also named nine sponsor-institution pairs, picked from over 100 applications, for its separate expedited-IND pilot. Limits: this is a proposal that would take effect a year after a final rule, it does not mention AI, and HHS's cost-savings claim is not quantified in the release.",
+   "source": "HHS",
+   "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html"
+  },
+  {
+   "date": "2026-12-18",
    "cat": "Lab capacity",
    "title": "Beroe analysts tell drug sponsors to lock in CRO rates and capacity early in 2027, pointing to record Q3 bookings such as IQVIA's $3.2 billion in R&D services (book-to-bill 1.2x) and Medpace's $873.4 million",
    "why": "Clinical-trial capacity, not only preclinical, is tightening, and buyers are being told to pre-book, which hands pricing power to the CROs. Limits: this is an opinion column; its roughly two-quarter window before price rises and the $10-20 billion of work BIOSECURE could move away from Chinese providers are estimates, not reported figures.",
@@ -323,6 +355,22 @@
   },
   {
    "date": "2026-12-16",
+   "cat": "Data",
+   "title": "GSK licenses Onyx Bio's de-identified immune data, which pairs repeated immune profiles of the same people over time with single-cell multiomics, to build AI models of the human immune system; terms not disclosed",
+   "why": "Pharma is now paying for longitudinal human data, which exists only if someone follows the same people for months, from a company that raised an $8 million seed in October, so data collection rather than modelling is what gets licensed. Limits: no price, sample size or exclusivity was disclosed; STAT describes the donors as healthy people and autoimmune patients, which the press release does not spell out.",
+   "source": "Onyx Bio via Biotech Newswire",
+   "url": "https://www.biotechnewswire.ai/202612162857/onyx-announces-platform-access-and-data-license-agreement-with-gsk-to-support-ai-models-of-the-human-immune-system.html"
+  },
+  {
+   "date": "2026-12-16",
+   "cat": "Regulation",
+   "title": "The US National Security Commission on Emerging Biotechnology winds down, counting legislative action on 44 of its 49 recommendations and 29 provisions from 26 recommendations signed into law, in full or in part",
+   "why": "With the commission closed on Dec 18, US biotech policy toward China now runs through individual bills and agencies with no single coordinator, while the OMB 'biotechnology companies of concern' list was still unpublished at last check. Limits: these are the commission's own tallies, 'legislative action' is not enactment, and its costliest idea, $15 billion over five years per Fierce Biotech, is a recommendation, not appropriated money.",
+   "source": "NSCEB",
+   "url": "https://www.biotech.senate.gov/press-releases/nsceb-laid-the-groundwork-for-u-s-policy-leadership-calls-on-policymakers-to-deliver-in-2027/"
+  },
+  {
+   "date": "2026-12-16",
    "cat": "Deals",
    "title": "argenx completes its purchase of Unnatural Products, the AI-guided macrocyclic-peptide maker it agreed in November to buy for $550 million upfront and up to about $1.15 billion including CVRs",
    "why": "Buyers are paying for discovery throughput: Unnatural pairs AI-guided design with massively parallel synthesis and direct-to-biology screening, so the lab engine was bought along with the models. Limits: the completion release restates no price, argenx already held a minority stake, and everything above $550 million is contingent value rights paid only if milestones are met.",
@@ -360,6 +408,22 @@
    "why": "If engineered tissue predicts human response well enough, it competes with animal studies, the bottleneck we track. Regulators have not said how much of that evidence they will accept.",
    "source": "Wilson Sonsini",
    "url": "https://www.wsgr.com/en/insights/wilson-sonsini-advises-polyphron-on-dollar82-million-series-a.html"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "Supply",
+   "title": "Germany used non-human primates 1,259 times in animal experiments in 2025, up 16% from 1,088 in 2024, while total animals used in experiments fell 7.7% to 1,225,687",
+   "why": "Primates are moving against the trend: overall animal use is falling but monkey use is rising, which fits the picture behind China's price spike, where primate-dependent safety studies are the scarce step. Limits: 1,259 counts uses including re-use (1,115 were first-time), the numbers are small next to China's, and the 2024 figure comes from the group Aerzte gegen Tierversuche, consistent with BfR's stated 16% rise.",
+   "source": "BfR (German Federal Institute for Risk Assessment)",
+   "url": "https://www.bf3r.de/angebote/versuchstierzahlen/versuchstierzahlen-2025/"
+  },
+  {
+   "date": "2026-12-15",
+   "cat": "Models",
+   "title": "A GenBio AI team publishes ProteinMoE in Nature Methods, a 16-billion-parameter mixture-of-experts protein language model that activates about 28% of its weights, 4.6 billion, per amino acid",
+   "why": "Sparse mixture-of-experts designs let protein models grow without compute costs growing in step, the same trick frontier chat models use, so scale in biology is turning into an efficiency contest. Limits: the model was first posted as a preprint in November 2024, the weights are downloadable under GenBio's own community licence rather than a standard open-source one, and we read the paper's details through a news summary, not the Nature page.",
+   "source": "Bioengineer.org, on Nature Methods",
+   "url": "https://bioengineer.org/proteinmoe-uses-sparse-experts-to-predict-and-design-protein-sequences/"
   },
   {
    "date": "2026-12-15",
@@ -456,6 +520,14 @@
    "why": "Enrollment is the only hard number so far; the release gave no response or safety data, which decide whether it clears the Phase II hurdle where AI-derived drugs have not beaten average.",
    "source": "PR Newswire via TechNode",
    "url": "https://technode.global/prnasia/sabcs-2026-out-licensed-by-insilico-to-menarini-group-preliminary-phase-i-clinical-results-for-men2312-to-be-presented/"
+  },
+  {
+   "date": "2026-12-08",
+   "cat": "Models",
+   "title": "Molence Bio posts Mol-1, a 577-million-parameter model for biomolecular complexes, reporting 75.0% antibody-antigen docking success on FoldBench-AB and 88.3% when given the epitope, against 71.9% for Boltz-2 with the same hint",
+   "why": "Antibody-antigen docking is where structure models still miss most, and the 13-point jump from supplying the epitope shows how much a single experimental hint is worth; a sub-billion-parameter model competing here keeps this layer cheap to enter. Limits: self-reported preprint posted in early December; the unconstrained baselines appear only in a figure, and only the base model's code is on GitHub.",
+   "source": "arXiv",
+   "url": "https://arxiv.org/abs/2612.08103"
   },
   {
    "date": "2026-12-08",
